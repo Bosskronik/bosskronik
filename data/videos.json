@@ -4,10 +4,17 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7.17K",
-    "videos": "691",
+    "videos": "692",
     "views": "296,499"
   },
   "videos": [
+    {
+      "id": "FkA1_E7hib4",
+      "title": "\"He's Dead.\" \"Nah, I'm Still Alive, Promise.\" | Wardogs",
+      "url": "https://www.youtube.com/watch?v=FkA1_E7hib4",
+      "thumb": "https://i.ytimg.com/vi/FkA1_E7hib4/hqdefault.jpg",
+      "published": "2026-11-29T13:00:24+00:00"
+    },
     {
       "id": "Fl6SklfslKo",
       "title": "\"I Sent You an Express Mail\" — No Parachute | Wardogs",
@@ -105,14 +112,7 @@
       "url": "https://www.youtube.com/watch?v=6ginwTt2fXk",
       "thumb": "https://i.ytimg.com/vi/6ginwTt2fXk/hqdefault.jpg",
       "published": "2026-11-25T01:00:15+00:00"
-    },
-    {
-      "id": "6rTLrWs4J4w",
-      "title": "Long Shot After Long Shot, All the Way to 1st Place | Wardogs",
-      "url": "https://www.youtube.com/watch?v=6rTLrWs4J4w",
-      "thumb": "https://i.ytimg.com/vi/6rTLrWs4J4w/hqdefault.jpg",
-      "published": "2026-11-24T22:30:01+00:00"
     }
   ],
-  "updated": "2026-11-29T05:54:30.029290+00:00"
+  "updated": "2026-11-29T15:11:16.426239+00:00"
 }
