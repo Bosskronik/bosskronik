@@ -4,10 +4,31 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7.17K",
-    "videos": "692",
-    "views": "296,499"
+    "videos": "695",
+    "views": "297,002"
   },
   "videos": [
+    {
+      "id": "cnPkPpv5XDs",
+      "title": "Lou's Chopper Goes Down, Takes an Enemy Too | Wardogs",
+      "url": "https://www.youtube.com/watch?v=cnPkPpv5XDs",
+      "thumb": "https://i.ytimg.com/vi/cnPkPpv5XDs/hqdefault.jpg",
+      "published": "2026-11-29T21:00:09+00:00"
+    },
+    {
+      "id": "ek5BgpKoiyM",
+      "title": "\"Looted by Allies Three Times in This Game\" | Wardogs",
+      "url": "https://www.youtube.com/watch?v=ek5BgpKoiyM",
+      "thumb": "https://i.ytimg.com/vi/ek5BgpKoiyM/hqdefault.jpg",
+      "published": "2026-11-29T18:00:24+00:00"
+    },
+    {
+      "id": "p7ZlXImw9uo",
+      "title": "\"He's Not Coming… He's Sending Another One.\" | Wardogs",
+      "url": "https://www.youtube.com/watch?v=p7ZlXImw9uo",
+      "thumb": "https://i.ytimg.com/vi/p7ZlXImw9uo/hqdefault.jpg",
+      "published": "2026-11-29T15:30:14+00:00"
+    },
     {
       "id": "FkA1_E7hib4",
       "title": "\"He's Dead.\" \"Nah, I'm Still Alive, Promise.\" | Wardogs",
@@ -91,28 +112,7 @@
       "url": "https://www.youtube.com/watch?v=W7HJr0GQFjI",
       "thumb": "https://i.ytimg.com/vi/W7HJr0GQFjI/hqdefault.jpg",
       "published": "2026-11-26T18:30:15+00:00"
-    },
-    {
-      "id": "HQP1LjOeLQY",
-      "title": "3, 2, 1… 558 m, and He's Parachuting | Wardogs",
-      "url": "https://www.youtube.com/watch?v=HQP1LjOeLQY",
-      "thumb": "https://i.ytimg.com/vi/HQP1LjOeLQY/hqdefault.jpg",
-      "published": "2026-11-25T21:00:07+00:00"
-    },
-    {
-      "id": "_ZtCKIjXzhU",
-      "title": "We Won: 1st Place on the End Screen | Wardogs",
-      "url": "https://www.youtube.com/watch?v=_ZtCKIjXzhU",
-      "thumb": "https://i.ytimg.com/vi/_ZtCKIjXzhU/hqdefault.jpg",
-      "published": "2026-11-25T13:00:29+00:00"
-    },
-    {
-      "id": "6ginwTt2fXk",
-      "title": "175 m Shot, Then Instant Panic | Wardogs",
-      "url": "https://www.youtube.com/watch?v=6ginwTt2fXk",
-      "thumb": "https://i.ytimg.com/vi/6ginwTt2fXk/hqdefault.jpg",
-      "published": "2026-11-25T01:00:15+00:00"
     }
   ],
-  "updated": "2026-11-29T15:11:16.426239+00:00"
+  "updated": "2026-11-29T23:44:54.132237+00:00"
 }
