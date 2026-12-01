@@ -4,10 +4,24 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7.17K",
-    "videos": "695",
-    "views": "297,586"
+    "videos": "697",
+    "views": "297,872"
   },
   "videos": [
+    {
+      "id": "-bfXeOmbui4",
+      "title": "Chopper Watch #2: Headshot, Baby! | Wardogs Season 3",
+      "url": "https://www.youtube.com/watch?v=-bfXeOmbui4",
+      "thumb": "https://i.ytimg.com/vi/-bfXeOmbui4/hqdefault.jpg",
+      "published": "2026-11-30T21:00:21+00:00"
+    },
+    {
+      "id": "XEfN6SagNVQ",
+      "title": "Chopper Watch #1: One Shot at 217 m | Wardogs Season 3",
+      "url": "https://www.youtube.com/watch?v=XEfN6SagNVQ",
+      "thumb": "https://i.ytimg.com/vi/XEfN6SagNVQ/hqdefault.jpg",
+      "published": "2026-11-30T16:00:09+00:00"
+    },
     {
       "id": "cnPkPpv5XDs",
       "title": "Lou's Chopper Goes Down, Takes an Enemy Too | Wardogs",
@@ -98,21 +112,7 @@
       "url": "https://www.youtube.com/watch?v=GiFonOhOfj8",
       "thumb": "https://i.ytimg.com/vi/GiFonOhOfj8/hqdefault.jpg",
       "published": "2026-11-27T01:00:14+00:00"
-    },
-    {
-      "id": "CPK7RQazhNw",
-      "title": "705 Meters Out, One Bullet | Wardogs",
-      "url": "https://www.youtube.com/watch?v=CPK7RQazhNw",
-      "thumb": "https://i.ytimg.com/vi/CPK7RQazhNw/hqdefault.jpg",
-      "published": "2026-11-26T22:30:19+00:00"
-    },
-    {
-      "id": "W7HJr0GQFjI",
-      "title": "3, 2, 1… 558 m, and He's Parachuting | Wardogs",
-      "url": "https://www.youtube.com/watch?v=W7HJr0GQFjI",
-      "thumb": "https://i.ytimg.com/vi/W7HJr0GQFjI/hqdefault.jpg",
-      "published": "2026-11-26T18:30:15+00:00"
     }
   ],
-  "updated": "2026-11-30T06:33:15.508745+00:00"
+  "updated": "2026-12-01T01:14:12.076116+00:00"
 }
