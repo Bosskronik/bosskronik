@@ -4,10 +4,31 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7.17K",
-    "videos": "697",
-    "views": "297,872"
+    "videos": "700",
+    "views": "298,279"
   },
   "videos": [
+    {
+      "id": "7gowg8Sxmmc",
+      "title": "Lou takes him down | Wardogs",
+      "url": "https://www.youtube.com/watch?v=7gowg8Sxmmc",
+      "thumb": "https://i.ytimg.com/vi/7gowg8Sxmmc/hqdefault.jpg",
+      "published": "2026-12-01T23:30:38+00:00"
+    },
+    {
+      "id": "cv-u0TCEg7U",
+      "title": "Chopper Watch #4: Chopper in the Back | Wardogs Season 3",
+      "url": "https://www.youtube.com/watch?v=cv-u0TCEg7U",
+      "thumb": "https://i.ytimg.com/vi/cv-u0TCEg7U/hqdefault.jpg",
+      "published": "2026-12-01T21:00:23+00:00"
+    },
+    {
+      "id": "fLXArAV6Vwo",
+      "title": "Chopper Watch #3: Target Destroyed | Wardogs Season 3",
+      "url": "https://www.youtube.com/watch?v=fLXArAV6Vwo",
+      "thumb": "https://i.ytimg.com/vi/fLXArAV6Vwo/hqdefault.jpg",
+      "published": "2026-12-01T16:00:09+00:00"
+    },
     {
       "id": "-bfXeOmbui4",
       "title": "Chopper Watch #2: Headshot, Baby! | Wardogs Season 3",
@@ -91,28 +112,7 @@
       "url": "https://www.youtube.com/watch?v=FSFNifV4QiQ",
       "thumb": "https://i.ytimg.com/vi/FSFNifV4QiQ/hqdefault.jpg",
       "published": "2026-11-27T15:30:10+00:00"
-    },
-    {
-      "id": "ba1qzDGfNts",
-      "title": "\"I Don't See Him\" — Then \"He's Dead\" | Wardogs",
-      "url": "https://www.youtube.com/watch?v=ba1qzDGfNts",
-      "thumb": "https://i.ytimg.com/vi/ba1qzDGfNts/hqdefault.jpg",
-      "published": "2026-11-27T13:00:15+00:00"
-    },
-    {
-      "id": "y2mcVzRMCvI",
-      "title": "\"What a Shot!\" 432 m Before the Big One | Wardogs",
-      "url": "https://www.youtube.com/watch?v=y2mcVzRMCvI",
-      "thumb": "https://i.ytimg.com/vi/y2mcVzRMCvI/hqdefault.jpg",
-      "published": "2026-11-27T03:30:16+00:00"
-    },
-    {
-      "id": "GiFonOhOfj8",
-      "title": "Can I Hit It From 705 m? | Wardogs",
-      "url": "https://www.youtube.com/watch?v=GiFonOhOfj8",
-      "thumb": "https://i.ytimg.com/vi/GiFonOhOfj8/hqdefault.jpg",
-      "published": "2026-11-27T01:00:14+00:00"
     }
   ],
-  "updated": "2026-12-01T01:14:12.076116+00:00"
+  "updated": "2026-12-02T01:23:54.636226+00:00"
 }
