@@ -5,9 +5,30 @@
   "channel": {
     "subs": "7.16K",
     "videos": "703",
-    "views": "298,648"
+    "views": "300,406"
   },
   "videos": [
+    {
+      "id": "sqgDniVncOE",
+      "title": "39 m shot | Wardogs",
+      "url": "https://www.youtube.com/watch?v=sqgDniVncOE",
+      "thumb": "https://i.ytimg.com/vi/sqgDniVncOE/hqdefault.jpg",
+      "published": "2026-12-03T23:30:29+00:00"
+    },
+    {
+      "id": "RMIXLUsVuOU",
+      "title": "Stay Close, I'll Heal. | Wardogs Season 3",
+      "url": "https://www.youtube.com/watch?v=RMIXLUsVuOU",
+      "thumb": "https://i.ytimg.com/vi/RMIXLUsVuOU/hqdefault.jpg",
+      "published": "2026-12-03T21:00:23+00:00"
+    },
+    {
+      "id": "V0PavAlf2U8",
+      "title": "Chopper Watch #7: Down, Chopper Overhead | Wardogs Season 3",
+      "url": "https://www.youtube.com/watch?v=V0PavAlf2U8",
+      "thumb": "https://i.ytimg.com/vi/V0PavAlf2U8/hqdefault.jpg",
+      "published": "2026-12-03T16:00:20+00:00"
+    },
     {
       "id": "6xhx7a7gthA",
       "title": "Chopper Watch #6: Three in the Glass | Wardogs Season 3",
@@ -91,28 +112,7 @@
       "url": "https://www.youtube.com/watch?v=FkA1_E7hib4",
       "thumb": "https://i.ytimg.com/vi/FkA1_E7hib4/hqdefault.jpg",
       "published": "2026-11-29T13:00:24+00:00"
-    },
-    {
-      "id": "Fl6SklfslKo",
-      "title": "\"I Sent You an Express Mail\" — No Parachute | Wardogs",
-      "url": "https://www.youtube.com/watch?v=Fl6SklfslKo",
-      "thumb": "https://i.ytimg.com/vi/Fl6SklfslKo/hqdefault.jpg",
-      "published": "2026-11-29T03:30:35+00:00"
-    },
-    {
-      "id": "ZDa2bwL8u-4",
-      "title": "Lou's Chopper Goes Down, Takes an Enemy Too | Wardogs",
-      "url": "https://www.youtube.com/watch?v=ZDa2bwL8u-4",
-      "thumb": "https://i.ytimg.com/vi/ZDa2bwL8u-4/hqdefault.jpg",
-      "published": "2026-11-29T01:00:34+00:00"
-    },
-    {
-      "id": "kkaSvM9-9SU",
-      "title": "Out of Gas, Lou Flew In Fuel… Then an Enemy Chopper Showed Up | Wardogs",
-      "url": "https://www.youtube.com/watch?v=kkaSvM9-9SU",
-      "thumb": "https://i.ytimg.com/vi/kkaSvM9-9SU/hqdefault.jpg",
-      "published": "2026-11-28T22:30:15+00:00"
     }
   ],
-  "updated": "2026-12-03T06:23:35.584783+00:00"
+  "updated": "2026-12-04T07:33:42.783962+00:00"
 }
