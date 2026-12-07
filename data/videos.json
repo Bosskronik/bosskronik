@@ -9,6 +9,13 @@
   },
   "videos": [
     {
+      "id": "arwNbHZX6qc",
+      "title": "They're on the ground | Wardogs",
+      "url": "https://www.youtube.com/watch?v=arwNbHZX6qc",
+      "thumb": "https://i.ytimg.com/vi/arwNbHZX6qc/hqdefault.jpg",
+      "published": "2026-12-06T22:30:29+00:00"
+    },
+    {
       "id": "sqgDniVncOE",
       "title": "39 m shot | Wardogs",
       "url": "https://www.youtube.com/watch?v=sqgDniVncOE",
@@ -105,14 +112,7 @@
       "url": "https://www.youtube.com/watch?v=p7ZlXImw9uo",
       "thumb": "https://i.ytimg.com/vi/p7ZlXImw9uo/hqdefault.jpg",
       "published": "2026-11-29T15:30:14+00:00"
-    },
-    {
-      "id": "FkA1_E7hib4",
-      "title": "\"He's Dead.\" \"Nah, I'm Still Alive, Promise.\" | Wardogs",
-      "url": "https://www.youtube.com/watch?v=FkA1_E7hib4",
-      "thumb": "https://i.ytimg.com/vi/FkA1_E7hib4/hqdefault.jpg",
-      "published": "2026-11-29T13:00:24+00:00"
     }
   ],
-  "updated": "2026-12-06T19:55:47.670161+00:00"
+  "updated": "2026-12-07T06:34:13.766394+00:00"
 }
