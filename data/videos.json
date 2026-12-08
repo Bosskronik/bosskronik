@@ -5,9 +5,23 @@
   "channel": {
     "subs": "7.16K",
     "videos": "706",
-    "views": "301,919"
+    "views": "301,958"
   },
   "videos": [
+    {
+      "id": "irZTbEZyjnI",
+      "title": "He gets his teammate back up | Wardogs",
+      "url": "https://www.youtube.com/watch?v=irZTbEZyjnI",
+      "thumb": "https://i.ytimg.com/vi/irZTbEZyjnI/hqdefault.jpg",
+      "published": "2026-12-07T21:00:30+00:00"
+    },
+    {
+      "id": "Z5XJ6ojM_r0",
+      "title": "Vehicle destroyed at 8 m | Wardogs",
+      "url": "https://www.youtube.com/watch?v=Z5XJ6ojM_r0",
+      "thumb": "https://i.ytimg.com/vi/Z5XJ6ojM_r0/hqdefault.jpg",
+      "published": "2026-12-07T16:00:00+00:00"
+    },
     {
       "id": "arwNbHZX6qc",
       "title": "They're on the ground | Wardogs",
@@ -98,21 +112,7 @@
       "url": "https://www.youtube.com/watch?v=cnPkPpv5XDs",
       "thumb": "https://i.ytimg.com/vi/cnPkPpv5XDs/hqdefault.jpg",
       "published": "2026-11-29T21:00:09+00:00"
-    },
-    {
-      "id": "ek5BgpKoiyM",
-      "title": "\"Looted by Allies Three Times in This Game\" | Wardogs",
-      "url": "https://www.youtube.com/watch?v=ek5BgpKoiyM",
-      "thumb": "https://i.ytimg.com/vi/ek5BgpKoiyM/hqdefault.jpg",
-      "published": "2026-11-29T18:00:24+00:00"
-    },
-    {
-      "id": "p7ZlXImw9uo",
-      "title": "\"He's Not Coming… He's Sending Another One.\" | Wardogs",
-      "url": "https://www.youtube.com/watch?v=p7ZlXImw9uo",
-      "thumb": "https://i.ytimg.com/vi/p7ZlXImw9uo/hqdefault.jpg",
-      "published": "2026-11-29T15:30:14+00:00"
     }
   ],
-  "updated": "2026-12-07T06:34:13.766394+00:00"
+  "updated": "2026-12-08T01:24:43.462504+00:00"
 }
