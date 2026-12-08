@@ -4,10 +4,17 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7.16K",
-    "videos": "706",
-    "views": "301,958"
+    "videos": "710",
+    "views": "301,968"
   },
   "videos": [
+    {
+      "id": "Bfm2TN7hoko",
+      "title": "Driving the spawn APC | Wardogs",
+      "url": "https://www.youtube.com/watch?v=Bfm2TN7hoko",
+      "thumb": "https://i.ytimg.com/vi/Bfm2TN7hoko/hqdefault.jpg",
+      "published": "2026-12-08T16:00:36+00:00"
+    },
     {
       "id": "irZTbEZyjnI",
       "title": "He gets his teammate back up | Wardogs",
@@ -105,14 +112,7 @@
       "url": "https://www.youtube.com/watch?v=XEfN6SagNVQ",
       "thumb": "https://i.ytimg.com/vi/XEfN6SagNVQ/hqdefault.jpg",
       "published": "2026-11-30T16:00:09+00:00"
-    },
-    {
-      "id": "cnPkPpv5XDs",
-      "title": "Lou's Chopper Goes Down, Takes an Enemy Too | Wardogs",
-      "url": "https://www.youtube.com/watch?v=cnPkPpv5XDs",
-      "thumb": "https://i.ytimg.com/vi/cnPkPpv5XDs/hqdefault.jpg",
-      "published": "2026-11-29T21:00:09+00:00"
     }
   ],
-  "updated": "2026-12-08T01:24:43.462504+00:00"
+  "updated": "2026-12-08T17:44:42.826336+00:00"
 }
