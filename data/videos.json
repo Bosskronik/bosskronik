@@ -4,10 +4,17 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7.15K",
-    "videos": "712",
-    "views": "302,096"
+    "videos": "713",
+    "views": "302,371"
   },
   "videos": [
+    {
+      "id": "TgTxkM-EIh4",
+      "title": "APC in the hot zone | Wardogs",
+      "url": "https://www.youtube.com/watch?v=TgTxkM-EIh4",
+      "thumb": "https://i.ytimg.com/vi/TgTxkM-EIh4/hqdefault.jpg",
+      "published": "2026-12-09T16:00:23+00:00"
+    },
     {
       "id": "S-09LMkyV3U",
       "title": "558 m Felt Far. Then I Hit 705 m | Wardogs",
@@ -105,14 +112,7 @@
       "url": "https://www.youtube.com/watch?v=cv-u0TCEg7U",
       "thumb": "https://i.ytimg.com/vi/cv-u0TCEg7U/hqdefault.jpg",
       "published": "2026-12-01T21:00:23+00:00"
-    },
-    {
-      "id": "fLXArAV6Vwo",
-      "title": "Chopper Watch #3: Target Destroyed | Wardogs Season 3",
-      "url": "https://www.youtube.com/watch?v=fLXArAV6Vwo",
-      "thumb": "https://i.ytimg.com/vi/fLXArAV6Vwo/hqdefault.jpg",
-      "published": "2026-12-01T16:00:09+00:00"
     }
   ],
-  "updated": "2026-12-09T03:18:47.016646+00:00"
+  "updated": "2026-12-09T20:03:02.440684+00:00"
 }
