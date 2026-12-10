@@ -4,10 +4,24 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7.15K",
-    "videos": "713",
-    "views": "302,371"
+    "videos": "715",
+    "views": "302,624"
   },
   "videos": [
+    {
+      "id": "I8Yy57WXVA4",
+      "title": "Chopper Watch #8: Two in the Sky, Then a Rocket | Wardogs",
+      "url": "https://www.youtube.com/watch?v=I8Yy57WXVA4",
+      "thumb": "https://i.ytimg.com/vi/I8Yy57WXVA4/hqdefault.jpg",
+      "published": "2026-12-10T01:00:25+00:00"
+    },
+    {
+      "id": "mWbj3p-WPT4",
+      "title": "A revive and a clean shot | Wardogs",
+      "url": "https://www.youtube.com/watch?v=mWbj3p-WPT4",
+      "thumb": "https://i.ytimg.com/vi/mWbj3p-WPT4/hqdefault.jpg",
+      "published": "2026-12-09T21:00:39+00:00"
+    },
     {
       "id": "TgTxkM-EIh4",
       "title": "APC in the hot zone | Wardogs",
@@ -98,21 +112,7 @@
       "url": "https://www.youtube.com/watch?v=JNw9AmtO6n8",
       "thumb": "https://i.ytimg.com/vi/JNw9AmtO6n8/hqdefault.jpg",
       "published": "2026-12-02T16:00:26+00:00"
-    },
-    {
-      "id": "7gowg8Sxmmc",
-      "title": "Lou takes him down | Wardogs",
-      "url": "https://www.youtube.com/watch?v=7gowg8Sxmmc",
-      "thumb": "https://i.ytimg.com/vi/7gowg8Sxmmc/hqdefault.jpg",
-      "published": "2026-12-01T23:30:38+00:00"
-    },
-    {
-      "id": "cv-u0TCEg7U",
-      "title": "Chopper Watch #4: Chopper in the Back | Wardogs Season 3",
-      "url": "https://www.youtube.com/watch?v=cv-u0TCEg7U",
-      "thumb": "https://i.ytimg.com/vi/cv-u0TCEg7U/hqdefault.jpg",
-      "published": "2026-12-01T21:00:23+00:00"
     }
   ],
-  "updated": "2026-12-09T20:03:02.440684+00:00"
+  "updated": "2026-12-10T13:17:10.142950+00:00"
 }
