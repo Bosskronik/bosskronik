@@ -4,10 +4,24 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7.15K",
-    "videos": "715",
-    "views": "302,624"
+    "videos": "717",
+    "views": "303,068"
   },
   "videos": [
+    {
+      "id": "LYxmIpP8AeU",
+      "title": "Wait for My Call, Boys. Then Lou Goes Down | Wardogs Season 3",
+      "url": "https://www.youtube.com/watch?v=LYxmIpP8AeU",
+      "thumb": "https://i.ytimg.com/vi/LYxmIpP8AeU/hqdefault.jpg",
+      "published": "2026-12-10T21:00:37+00:00"
+    },
+    {
+      "id": "N97mpeBllw0",
+      "title": "Best moments of the match | Wardogs",
+      "url": "https://www.youtube.com/watch?v=N97mpeBllw0",
+      "thumb": "https://i.ytimg.com/vi/N97mpeBllw0/hqdefault.jpg",
+      "published": "2026-12-10T16:00:33+00:00"
+    },
     {
       "id": "I8Yy57WXVA4",
       "title": "Chopper Watch #8: Two in the Sky, Then a Rocket | Wardogs",
@@ -98,21 +112,7 @@
       "url": "https://www.youtube.com/watch?v=6xhx7a7gthA",
       "thumb": "https://i.ytimg.com/vi/6xhx7a7gthA/hqdefault.jpg",
       "published": "2026-12-02T21:00:23+00:00"
-    },
-    {
-      "id": "Ow_RCdc-Ma0",
-      "title": "42 m shot | Wardogs",
-      "url": "https://www.youtube.com/watch?v=Ow_RCdc-Ma0",
-      "thumb": "https://i.ytimg.com/vi/Ow_RCdc-Ma0/hqdefault.jpg",
-      "published": "2026-12-02T18:30:19+00:00"
-    },
-    {
-      "id": "JNw9AmtO6n8",
-      "title": "Chopper Watch #5: Chopper Above the Church | Wardogs",
-      "url": "https://www.youtube.com/watch?v=JNw9AmtO6n8",
-      "thumb": "https://i.ytimg.com/vi/JNw9AmtO6n8/hqdefault.jpg",
-      "published": "2026-12-02T16:00:26+00:00"
     }
   ],
-  "updated": "2026-12-10T13:17:10.142950+00:00"
+  "updated": "2026-12-11T08:56:21.434952+00:00"
 }
