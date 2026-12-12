@@ -5,9 +5,23 @@
   "channel": {
     "subs": "7.15K",
     "videos": "717",
-    "views": "303,068"
+    "views": "303,190"
   },
   "videos": [
+    {
+      "id": "LItFGtzXD8A",
+      "title": "The squad loses it | Wardogs",
+      "url": "https://www.youtube.com/watch?v=LItFGtzXD8A",
+      "thumb": "https://i.ytimg.com/vi/LItFGtzXD8A/hqdefault.jpg",
+      "published": "2026-12-11T21:30:35+00:00"
+    },
+    {
+      "id": "s-njvMO57kk",
+      "title": "When it all goes sideways | Wardogs",
+      "url": "https://www.youtube.com/watch?v=s-njvMO57kk",
+      "thumb": "https://i.ytimg.com/vi/s-njvMO57kk/hqdefault.jpg",
+      "published": "2026-12-11T17:00:09+00:00"
+    },
     {
       "id": "LYxmIpP8AeU",
       "title": "Wait for My Call, Boys. Then Lou Goes Down | Wardogs Season 3",
@@ -98,21 +112,7 @@
       "url": "https://www.youtube.com/watch?v=RMIXLUsVuOU",
       "thumb": "https://i.ytimg.com/vi/RMIXLUsVuOU/hqdefault.jpg",
       "published": "2026-12-03T21:00:23+00:00"
-    },
-    {
-      "id": "V0PavAlf2U8",
-      "title": "Chopper Watch #7: Down, Chopper Overhead | Wardogs Season 3",
-      "url": "https://www.youtube.com/watch?v=V0PavAlf2U8",
-      "thumb": "https://i.ytimg.com/vi/V0PavAlf2U8/hqdefault.jpg",
-      "published": "2026-12-03T16:00:20+00:00"
-    },
-    {
-      "id": "6xhx7a7gthA",
-      "title": "Chopper Watch #6: Three in the Glass | Wardogs Season 3",
-      "url": "https://www.youtube.com/watch?v=6xhx7a7gthA",
-      "thumb": "https://i.ytimg.com/vi/6xhx7a7gthA/hqdefault.jpg",
-      "published": "2026-12-02T21:00:23+00:00"
     }
   ],
-  "updated": "2026-12-11T08:56:21.434952+00:00"
+  "updated": "2026-12-12T05:14:55.452848+00:00"
 }
