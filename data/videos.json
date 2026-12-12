@@ -5,9 +5,23 @@
   "channel": {
     "subs": "7.15K",
     "videos": "717",
-    "views": "303,190"
+    "views": "303,428"
   },
   "videos": [
+    {
+      "id": "K8gH9qrCo6A",
+      "title": "That did not go to plan | Wardogs",
+      "url": "https://www.youtube.com/watch?v=K8gH9qrCo6A",
+      "thumb": "https://i.ytimg.com/vi/K8gH9qrCo6A/hqdefault.jpg",
+      "published": "2026-12-12T21:30:01+00:00"
+    },
+    {
+      "id": "U9BNxSbqgqU",
+      "title": "Caught in the chaos | Wardogs",
+      "url": "https://www.youtube.com/watch?v=U9BNxSbqgqU",
+      "thumb": "https://i.ytimg.com/vi/U9BNxSbqgqU/hqdefault.jpg",
+      "published": "2026-12-12T16:30:05+00:00"
+    },
     {
       "id": "LItFGtzXD8A",
       "title": "The squad loses it | Wardogs",
@@ -98,21 +112,7 @@
       "url": "https://www.youtube.com/watch?v=arwNbHZX6qc",
       "thumb": "https://i.ytimg.com/vi/arwNbHZX6qc/hqdefault.jpg",
       "published": "2026-12-06T22:30:29+00:00"
-    },
-    {
-      "id": "sqgDniVncOE",
-      "title": "39 m shot | Wardogs",
-      "url": "https://www.youtube.com/watch?v=sqgDniVncOE",
-      "thumb": "https://i.ytimg.com/vi/sqgDniVncOE/hqdefault.jpg",
-      "published": "2026-12-03T23:30:29+00:00"
-    },
-    {
-      "id": "RMIXLUsVuOU",
-      "title": "Stay Close, I'll Heal. | Wardogs Season 3",
-      "url": "https://www.youtube.com/watch?v=RMIXLUsVuOU",
-      "thumb": "https://i.ytimg.com/vi/RMIXLUsVuOU/hqdefault.jpg",
-      "published": "2026-12-03T21:00:23+00:00"
     }
   ],
-  "updated": "2026-12-12T05:14:55.452848+00:00"
+  "updated": "2026-12-12T21:40:35.906217+00:00"
 }
