@@ -5,9 +5,23 @@
   "channel": {
     "subs": "7.15K",
     "videos": "717",
-    "views": "303,571"
+    "views": "303,935"
   },
   "videos": [
+    {
+      "id": "E59aYlU8xyE",
+      "title": "It gets funnier | Wardogs",
+      "url": "https://www.youtube.com/watch?v=E59aYlU8xyE",
+      "thumb": "https://i.ytimg.com/vi/E59aYlU8xyE/hqdefault.jpg",
+      "published": "2026-12-13T21:30:11+00:00"
+    },
+    {
+      "id": "ku5KhLPaamU",
+      "title": "The squad talks it out | Wardogs",
+      "url": "https://www.youtube.com/watch?v=ku5KhLPaamU",
+      "thumb": "https://i.ytimg.com/vi/ku5KhLPaamU/hqdefault.jpg",
+      "published": "2026-12-13T17:00:22+00:00"
+    },
     {
       "id": "K8gH9qrCo6A",
       "title": "That did not go to plan | Wardogs",
@@ -98,21 +112,7 @@
       "url": "https://www.youtube.com/watch?v=irZTbEZyjnI",
       "thumb": "https://i.ytimg.com/vi/irZTbEZyjnI/hqdefault.jpg",
       "published": "2026-12-07T21:00:30+00:00"
-    },
-    {
-      "id": "Z5XJ6ojM_r0",
-      "title": "Vehicle destroyed at 8 m | Wardogs",
-      "url": "https://www.youtube.com/watch?v=Z5XJ6ojM_r0",
-      "thumb": "https://i.ytimg.com/vi/Z5XJ6ojM_r0/hqdefault.jpg",
-      "published": "2026-12-07T16:00:00+00:00"
-    },
-    {
-      "id": "arwNbHZX6qc",
-      "title": "They're on the ground | Wardogs",
-      "url": "https://www.youtube.com/watch?v=arwNbHZX6qc",
-      "thumb": "https://i.ytimg.com/vi/arwNbHZX6qc/hqdefault.jpg",
-      "published": "2026-12-06T22:30:29+00:00"
     }
   ],
-  "updated": "2026-12-13T11:55:36.342192+00:00"
+  "updated": "2026-12-14T03:25:50.112361+00:00"
 }
