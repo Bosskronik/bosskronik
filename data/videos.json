@@ -4,10 +4,24 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7.15K",
-    "videos": "717",
-    "views": "303,935"
+    "videos": "725",
+    "views": "304,161"
   },
   "videos": [
+    {
+      "id": "_oRQtFNacj4",
+      "title": "Nobody saw that coming | Wardogs",
+      "url": "https://www.youtube.com/watch?v=_oRQtFNacj4",
+      "thumb": "https://i.ytimg.com/vi/_oRQtFNacj4/hqdefault.jpg",
+      "published": "2026-12-14T21:30:05+00:00"
+    },
+    {
+      "id": "gr7WYjOPvjA",
+      "title": "That joke lands | Wardogs",
+      "url": "https://www.youtube.com/watch?v=gr7WYjOPvjA",
+      "thumb": "https://i.ytimg.com/vi/gr7WYjOPvjA/hqdefault.jpg",
+      "published": "2026-12-14T16:30:24+00:00"
+    },
     {
       "id": "E59aYlU8xyE",
       "title": "It gets funnier | Wardogs",
@@ -98,21 +112,7 @@
       "url": "https://www.youtube.com/watch?v=b1I-uqfNR8c",
       "thumb": "https://i.ytimg.com/vi/b1I-uqfNR8c/hqdefault.jpg",
       "published": "2026-12-08T21:00:28+00:00"
-    },
-    {
-      "id": "Bfm2TN7hoko",
-      "title": "Driving the spawn APC | Wardogs",
-      "url": "https://www.youtube.com/watch?v=Bfm2TN7hoko",
-      "thumb": "https://i.ytimg.com/vi/Bfm2TN7hoko/hqdefault.jpg",
-      "published": "2026-12-08T16:00:36+00:00"
-    },
-    {
-      "id": "irZTbEZyjnI",
-      "title": "He gets his teammate back up | Wardogs",
-      "url": "https://www.youtube.com/watch?v=irZTbEZyjnI",
-      "thumb": "https://i.ytimg.com/vi/irZTbEZyjnI/hqdefault.jpg",
-      "published": "2026-12-07T21:00:30+00:00"
     }
   ],
-  "updated": "2026-12-14T03:25:50.112361+00:00"
+  "updated": "2026-12-15T00:44:05.518580+00:00"
 }
