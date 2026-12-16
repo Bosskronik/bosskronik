@@ -3,11 +3,25 @@
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQzwqsRr5IfwatqzGlUWxyg",
   "fetched_via": "rss",
   "channel": {
-    "subs": "7.15K",
-    "videos": "725",
-    "views": "304,161"
+    "subs": "7.14K",
+    "videos": "727",
+    "views": "304,670"
   },
   "videos": [
+    {
+      "id": "sbdd7zoHg3A",
+      "title": "Pure disbelief | Wardogs",
+      "url": "https://www.youtube.com/watch?v=sbdd7zoHg3A",
+      "thumb": "https://i.ytimg.com/vi/sbdd7zoHg3A/hqdefault.jpg",
+      "published": "2026-12-15T21:30:37+00:00"
+    },
+    {
+      "id": "b3tmHNykbcY",
+      "title": "He did not expect that | Wardogs",
+      "url": "https://www.youtube.com/watch?v=b3tmHNykbcY",
+      "thumb": "https://i.ytimg.com/vi/b3tmHNykbcY/hqdefault.jpg",
+      "published": "2026-12-15T16:30:06+00:00"
+    },
     {
       "id": "_oRQtFNacj4",
       "title": "Nobody saw that coming | Wardogs",
@@ -98,21 +112,7 @@
       "url": "https://www.youtube.com/watch?v=TgTxkM-EIh4",
       "thumb": "https://i.ytimg.com/vi/TgTxkM-EIh4/hqdefault.jpg",
       "published": "2026-12-09T16:00:23+00:00"
-    },
-    {
-      "id": "S-09LMkyV3U",
-      "title": "558 m Felt Far. Then I Hit 705 m | Wardogs",
-      "url": "https://www.youtube.com/watch?v=S-09LMkyV3U",
-      "thumb": "https://i.ytimg.com/vi/S-09LMkyV3U/hqdefault.jpg",
-      "published": "2026-12-08T22:30:16+00:00"
-    },
-    {
-      "id": "b1I-uqfNR8c",
-      "title": "Watch this shot | Wardogs",
-      "url": "https://www.youtube.com/watch?v=b1I-uqfNR8c",
-      "thumb": "https://i.ytimg.com/vi/b1I-uqfNR8c/hqdefault.jpg",
-      "published": "2026-12-08T21:00:28+00:00"
     }
   ],
-  "updated": "2026-12-15T00:44:05.518580+00:00"
+  "updated": "2026-12-16T01:57:41.553333+00:00"
 }
