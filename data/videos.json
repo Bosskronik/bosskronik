@@ -5,9 +5,16 @@
   "channel": {
     "subs": "7.14K",
     "videos": "727",
-    "views": "304,670"
+    "views": "305,181"
   },
   "videos": [
+    {
+      "id": "skORUyEVddA",
+      "title": "He can't hold it in | Wardogs",
+      "url": "https://www.youtube.com/watch?v=skORUyEVddA",
+      "thumb": "https://i.ytimg.com/vi/skORUyEVddA/hqdefault.jpg",
+      "published": "2026-12-16T16:30:16+00:00"
+    },
     {
       "id": "sbdd7zoHg3A",
       "title": "Pure disbelief | Wardogs",
@@ -105,14 +112,7 @@
       "url": "https://www.youtube.com/watch?v=mWbj3p-WPT4",
       "thumb": "https://i.ytimg.com/vi/mWbj3p-WPT4/hqdefault.jpg",
       "published": "2026-12-09T21:00:39+00:00"
-    },
-    {
-      "id": "TgTxkM-EIh4",
-      "title": "APC in the hot zone | Wardogs",
-      "url": "https://www.youtube.com/watch?v=TgTxkM-EIh4",
-      "thumb": "https://i.ytimg.com/vi/TgTxkM-EIh4/hqdefault.jpg",
-      "published": "2026-12-09T16:00:23+00:00"
     }
   ],
-  "updated": "2026-12-16T01:57:41.553333+00:00"
+  "updated": "2026-12-16T16:45:59.982589+00:00"
 }
