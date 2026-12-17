@@ -5,9 +5,23 @@
   "channel": {
     "subs": "7.14K",
     "videos": "727",
-    "views": "305,336"
+    "views": "305,383"
   },
   "videos": [
+    {
+      "id": "SGVOmQqbHys",
+      "title": "Everything at once | Wardogs",
+      "url": "https://www.youtube.com/watch?v=SGVOmQqbHys",
+      "thumb": "https://i.ytimg.com/vi/SGVOmQqbHys/hqdefault.jpg",
+      "published": "2026-12-17T21:30:22+00:00"
+    },
+    {
+      "id": "biAVCyPXLYA",
+      "title": "Nothing goes to plan | Wardogs",
+      "url": "https://www.youtube.com/watch?v=biAVCyPXLYA",
+      "thumb": "https://i.ytimg.com/vi/biAVCyPXLYA/hqdefault.jpg",
+      "published": "2026-12-17T17:00:38+00:00"
+    },
     {
       "id": "skORUyEVddA",
       "title": "He can't hold it in | Wardogs",
@@ -98,21 +112,7 @@
       "url": "https://www.youtube.com/watch?v=N97mpeBllw0",
       "thumb": "https://i.ytimg.com/vi/N97mpeBllw0/hqdefault.jpg",
       "published": "2026-12-10T16:00:33+00:00"
-    },
-    {
-      "id": "I8Yy57WXVA4",
-      "title": "Chopper Watch #8: Two in the Sky, Then a Rocket | Wardogs",
-      "url": "https://www.youtube.com/watch?v=I8Yy57WXVA4",
-      "thumb": "https://i.ytimg.com/vi/I8Yy57WXVA4/hqdefault.jpg",
-      "published": "2026-12-10T01:00:25+00:00"
-    },
-    {
-      "id": "mWbj3p-WPT4",
-      "title": "A revive and a clean shot | Wardogs",
-      "url": "https://www.youtube.com/watch?v=mWbj3p-WPT4",
-      "thumb": "https://i.ytimg.com/vi/mWbj3p-WPT4/hqdefault.jpg",
-      "published": "2026-12-09T21:00:39+00:00"
     }
   ],
-  "updated": "2026-12-17T04:51:23.754805+00:00"
+  "updated": "2026-12-17T21:49:52.069167+00:00"
 }
