@@ -5,9 +5,23 @@
   "channel": {
     "subs": "7.14K",
     "videos": "727",
-    "views": "305,450"
+    "views": "306,363"
   },
   "videos": [
+    {
+      "id": "WVO-HU1gAUY",
+      "title": "Listen to this reaction | Wardogs",
+      "url": "https://www.youtube.com/watch?v=WVO-HU1gAUY",
+      "thumb": "https://i.ytimg.com/vi/WVO-HU1gAUY/hqdefault.jpg",
+      "published": "2026-12-18T21:30:10+00:00"
+    },
+    {
+      "id": "tLYkzwyYo1g",
+      "title": "Under fire | Wardogs",
+      "url": "https://www.youtube.com/watch?v=tLYkzwyYo1g",
+      "thumb": "https://i.ytimg.com/vi/tLYkzwyYo1g/hqdefault.jpg",
+      "published": "2026-12-18T16:30:34+00:00"
+    },
     {
       "id": "SGVOmQqbHys",
       "title": "Everything at once | Wardogs",
@@ -98,21 +112,7 @@
       "url": "https://www.youtube.com/watch?v=s-njvMO57kk",
       "thumb": "https://i.ytimg.com/vi/s-njvMO57kk/hqdefault.jpg",
       "published": "2026-12-11T17:00:09+00:00"
-    },
-    {
-      "id": "LYxmIpP8AeU",
-      "title": "Wait for My Call, Boys. Then Lou Goes Down | Wardogs Season 3",
-      "url": "https://www.youtube.com/watch?v=LYxmIpP8AeU",
-      "thumb": "https://i.ytimg.com/vi/LYxmIpP8AeU/hqdefault.jpg",
-      "published": "2026-12-10T21:00:37+00:00"
-    },
-    {
-      "id": "N97mpeBllw0",
-      "title": "Best moments of the match | Wardogs",
-      "url": "https://www.youtube.com/watch?v=N97mpeBllw0",
-      "thumb": "https://i.ytimg.com/vi/N97mpeBllw0/hqdefault.jpg",
-      "published": "2026-12-10T16:00:33+00:00"
     }
   ],
-  "updated": "2026-12-18T04:10:49.392056+00:00"
+  "updated": "2026-12-18T21:38:51.114200+00:00"
 }
