@@ -5,9 +5,16 @@
   "channel": {
     "subs": "7.14K",
     "videos": "727",
-    "views": "306,376"
+    "views": "308,047"
   },
   "videos": [
+    {
+      "id": "jUPL-XzvJmk",
+      "title": "No place to hide | Wardogs",
+      "url": "https://www.youtube.com/watch?v=jUPL-XzvJmk",
+      "thumb": "https://i.ytimg.com/vi/jUPL-XzvJmk/hqdefault.jpg",
+      "published": "2026-12-19T16:30:17+00:00"
+    },
     {
       "id": "WVO-HU1gAUY",
       "title": "Listen to this reaction | Wardogs",
@@ -105,14 +112,7 @@
       "url": "https://www.youtube.com/watch?v=LItFGtzXD8A",
       "thumb": "https://i.ytimg.com/vi/LItFGtzXD8A/hqdefault.jpg",
       "published": "2026-12-11T21:30:35+00:00"
-    },
-    {
-      "id": "s-njvMO57kk",
-      "title": "When it all goes sideways | Wardogs",
-      "url": "https://www.youtube.com/watch?v=s-njvMO57kk",
-      "thumb": "https://i.ytimg.com/vi/s-njvMO57kk/hqdefault.jpg",
-      "published": "2026-12-11T17:00:09+00:00"
     }
   ],
-  "updated": "2026-12-19T11:34:23.693464+00:00"
+  "updated": "2026-12-19T16:36:32.835478+00:00"
 }
