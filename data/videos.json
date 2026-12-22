@@ -5,9 +5,16 @@
   "channel": {
     "subs": "7.14K",
     "videos": "727",
-    "views": "310,880"
+    "views": "312,015"
   },
   "videos": [
+    {
+      "id": "0wtRBcWjvz8",
+      "title": "His reaction says it all | Wardogs",
+      "url": "https://www.youtube.com/watch?v=0wtRBcWjvz8",
+      "thumb": "https://i.ytimg.com/vi/0wtRBcWjvz8/hqdefault.jpg",
+      "published": "2026-12-21T16:30:31+00:00"
+    },
     {
       "id": "nTzkg22tyN4",
       "title": "Right in the moment | Wardogs",
@@ -105,14 +112,7 @@
       "url": "https://www.youtube.com/watch?v=E59aYlU8xyE",
       "thumb": "https://i.ytimg.com/vi/E59aYlU8xyE/hqdefault.jpg",
       "published": "2026-12-13T21:30:11+00:00"
-    },
-    {
-      "id": "ku5KhLPaamU",
-      "title": "The squad talks it out | Wardogs",
-      "url": "https://www.youtube.com/watch?v=ku5KhLPaamU",
-      "thumb": "https://i.ytimg.com/vi/ku5KhLPaamU/hqdefault.jpg",
-      "published": "2026-12-13T17:00:22+00:00"
     }
   ],
-  "updated": "2026-12-21T14:24:52.445772+00:00"
+  "updated": "2026-12-22T00:06:51.047283+00:00"
 }
