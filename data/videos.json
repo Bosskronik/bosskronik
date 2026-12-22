@@ -5,9 +5,23 @@
   "channel": {
     "subs": "7.14K",
     "videos": "727",
-    "views": "312,155"
+    "views": "312,585"
   },
   "videos": [
+    {
+      "id": "9qOLZFiCTh8",
+      "title": "Back in the fight | Wardogs",
+      "url": "https://www.youtube.com/watch?v=9qOLZFiCTh8",
+      "thumb": "https://i.ytimg.com/vi/9qOLZFiCTh8/hqdefault.jpg",
+      "published": "2026-12-22T21:30:16+00:00"
+    },
+    {
+      "id": "JQTNJJI44Ms",
+      "title": "Round after round | Wardogs",
+      "url": "https://www.youtube.com/watch?v=JQTNJJI44Ms",
+      "thumb": "https://i.ytimg.com/vi/JQTNJJI44Ms/hqdefault.jpg",
+      "published": "2026-12-22T17:00:38+00:00"
+    },
     {
       "id": "0wtRBcWjvz8",
       "title": "His reaction says it all | Wardogs",
@@ -98,21 +112,7 @@
       "url": "https://www.youtube.com/watch?v=_oRQtFNacj4",
       "thumb": "https://i.ytimg.com/vi/_oRQtFNacj4/hqdefault.jpg",
       "published": "2026-12-14T21:30:05+00:00"
-    },
-    {
-      "id": "gr7WYjOPvjA",
-      "title": "That joke lands | Wardogs",
-      "url": "https://www.youtube.com/watch?v=gr7WYjOPvjA",
-      "thumb": "https://i.ytimg.com/vi/gr7WYjOPvjA/hqdefault.jpg",
-      "published": "2026-12-14T16:30:24+00:00"
-    },
-    {
-      "id": "E59aYlU8xyE",
-      "title": "It gets funnier | Wardogs",
-      "url": "https://www.youtube.com/watch?v=E59aYlU8xyE",
-      "thumb": "https://i.ytimg.com/vi/E59aYlU8xyE/hqdefault.jpg",
-      "published": "2026-12-13T21:30:11+00:00"
     }
   ],
-  "updated": "2026-12-22T13:34:49.793049+00:00"
+  "updated": "2026-12-22T22:46:56.899658+00:00"
 }
