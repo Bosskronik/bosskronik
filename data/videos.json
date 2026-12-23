@@ -5,9 +5,16 @@
   "channel": {
     "subs": "7.14K",
     "videos": "727",
-    "views": "312,810"
+    "views": "313,063"
   },
   "videos": [
+    {
+      "id": "52iBGplg1w8",
+      "title": "Every drop brings a payout | Wardogs",
+      "url": "https://www.youtube.com/watch?v=52iBGplg1w8",
+      "thumb": "https://i.ytimg.com/vi/52iBGplg1w8/hqdefault.jpg",
+      "published": "2026-12-23T16:30:34+00:00"
+    },
     {
       "id": "9qOLZFiCTh8",
       "title": "Back in the fight | Wardogs",
@@ -105,14 +112,7 @@
       "url": "https://www.youtube.com/watch?v=b3tmHNykbcY",
       "thumb": "https://i.ytimg.com/vi/b3tmHNykbcY/hqdefault.jpg",
       "published": "2026-12-15T16:30:06+00:00"
-    },
-    {
-      "id": "_oRQtFNacj4",
-      "title": "Nobody saw that coming | Wardogs",
-      "url": "https://www.youtube.com/watch?v=_oRQtFNacj4",
-      "thumb": "https://i.ytimg.com/vi/_oRQtFNacj4/hqdefault.jpg",
-      "published": "2026-12-14T21:30:05+00:00"
     }
   ],
-  "updated": "2026-12-23T13:12:05.306619+00:00"
+  "updated": "2026-12-23T22:38:09.344034+00:00"
 }
