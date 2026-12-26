@@ -798,6 +798,16 @@ const socialsClose=document.getElementById('socials-close');
 function updateSocials(){
   const socials=['rumble','youtube','tiktok','instagram','facebook','x'].map(k=>PLATFORMS.find(p=>p.k===k)).filter(Boolean);
   socials.push({k:'patreon',n:'Patreon',h:t('socials_patreon'),url:'https://www.patreon.com/15877035/join',cl:''});
+  for(let i=0;i<socials.length;i++){
+    const p=socials[i];
+    if(p.k==='youtube'){
+      const u=new URL(p.url);u.searchParams.set('sub_confirmation','1');
+      socials[i]={...p,url:u.href};
+    }else if(p.k==='x'){
+      const handle=new URL(p.url).pathname.split('/').filter(Boolean)[0];
+      socials[i]={...p,url:'https://x.com/intent/follow?screen_name='+encodeURIComponent(handle)};
+    }
+  }
   document.getElementById('socials-grid').innerHTML=socials.map(p=>'<a href="'+esc(p.url)+'" target="_blank" rel="noopener noreferrer" data-social="'+esc(p.k)+'">'+(ICONS[p.k]||'')+'<span class="social-info"><span class="social-name">'+esc(p.n)+'</span><span class="social-handle">'+(p.k==='patreon'?esc(p.h):'<bdi dir="ltr">'+esc(p.h)+'</bdi>')+'</span></span><span class="social-arrow" aria-hidden="true">→</span></a>').join('');
   socialsClose.setAttribute('aria-label',t('follow_close'));
   socialsClose.title=t('follow_close');
