@@ -9,6 +9,20 @@
   },
   "videos": [
     {
+      "id": "PTRKNoj4zqk",
+      "title": "Not enough gas | Wardogs",
+      "url": "https://www.youtube.com/watch?v=PTRKNoj4zqk",
+      "thumb": "https://i.ytimg.com/vi/PTRKNoj4zqk/hqdefault.jpg",
+      "published": "2026-12-26T17:00:29+00:00",
+      "format": "long",
+      "source_url": "https://www.youtube.com/watch?v=PTRKNoj4zqk",
+      "rumble_url": "https://rumble.com/v7k15ym-not-enough-gas-wardogs.html",
+      "rumble_embed_url": "https://rumble.com/embed/v7hut14/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/67/s8/1/U/r/-/o/Ur-oB.qR4e-small-Not-enough-gas-Wardogs..jpg",
+      "rumble_duration": 1535,
+      "rumble_published": "2026-12-26T17:30:00+00:00"
+    },
+    {
       "id": "oyVfh7uRopQ",
       "title": "Spotted, then dropped | Wardogs",
       "url": "https://www.youtube.com/watch?v=oyVfh7uRopQ",
@@ -203,20 +217,6 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/cb/s8/1/-/V/X/l/-VXlB.aiEB-small-He-cant-hold-it-in-Wardogs..jpg",
       "rumble_duration": 30,
       "rumble_published": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "id": "sbdd7zoHg3A",
-      "title": "Pure disbelief | Wardogs",
-      "url": "https://www.youtube.com/watch?v=sbdd7zoHg3A",
-      "thumb": "https://i.ytimg.com/vi/sbdd7zoHg3A/hqdefault.jpg",
-      "published": "2026-12-15T21:30:37+00:00",
-      "format": "short",
-      "source_url": "https://www.youtube.com/shorts/sbdd7zoHg3A",
-      "rumble_url": "https://rumble.com/shorts/v7jj7cc",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcueu/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/6f/s8/1/S/R/X/l/SRXlB.aiEB-small-Pure-disbelief-Wardogs..jpg",
-      "rumble_duration": 15,
-      "rumble_published": "2026-12-15T22:00:00+00:00"
     }
   ],
   "sessions": [
@@ -225,10 +225,14 @@
       "title": "Not enough gas | Wardogs",
       "url": "https://www.youtube.com/watch?v=PTRKNoj4zqk",
       "thumb": "https://i.ytimg.com/vi/PTRKNoj4zqk/hqdefault.jpg",
+      "published": "2026-12-26T17:00:29+00:00",
       "format": "long",
-      "rumble_url": null,
-      "rumble_embed_url": null,
-      "rumble_thumbnail": null
+      "source_url": "https://www.youtube.com/watch?v=PTRKNoj4zqk",
+      "rumble_url": "https://rumble.com/v7k15ym-not-enough-gas-wardogs.html",
+      "rumble_embed_url": "https://rumble.com/embed/v7hut14/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/67/s8/1/U/r/-/o/Ur-oB.qR4e-small-Not-enough-gas-Wardogs..jpg",
+      "rumble_duration": 1535,
+      "rumble_published": "2026-12-26T17:30:00+00:00"
     },
     {
       "id": "JQTNJJI44Ms",
@@ -294,6 +298,15 @@
     ],
     "sessions": [
       {
+        "title": "Not enough gas | Wardogs",
+        "rumble_url": "https://rumble.com/v7k15ym-not-enough-gas-wardogs.html",
+        "rumble_embed_url": "https://rumble.com/embed/v7hut14/",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/67/s8/1/U/r/-/o/Ur-oB.qR4e-small-Not-enough-gas-Wardogs..jpg",
+        "duration": 1535,
+        "published": "2026-12-26T17:30:00+00:00",
+        "format": "long"
+      },
+      {
         "title": "Round after round | Wardogs",
         "rumble_url": "https://rumble.com/v7jj89s-round-after-round-wardogs.html",
         "rumble_embed_url": "https://rumble.com/embed/v7hcvca/",
@@ -328,18 +341,19 @@
         "duration": 918,
         "published": "2026-12-11T17:30:00+00:00",
         "format": "long"
-      },
-      {
-        "title": "They're on the ground | Wardogs",
-        "rumble_url": "https://rumble.com/v7jg9fe-theyre-on-the-ground-wardogs.html",
-        "rumble_embed_url": "https://rumble.com/embed/v7h9whw/",
-        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/64/s8/1/6/k/q/l/6kqlB.qR4e-small-Theyre-on-the-ground-Wardog..jpg",
-        "duration": 3944,
-        "published": "2026-12-06T23:00:00+00:00",
-        "format": "long"
       }
     ],
     "catalog": [
+      {
+        "title": "Not enough gas | Wardogs",
+        "rumble_url": "https://rumble.com/v7k15ym-not-enough-gas-wardogs.html",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/67/s8/1/U/r/-/o/Ur-oB.qR4e-small-Not-enough-gas-Wardogs..jpg",
+        "duration": 1535,
+        "published": "2026-12-26T17:30:00+00:00",
+        "format": "long",
+        "rumble_embed_url": "https://rumble.com/embed/v7hut14/",
+        "verified": true
+      },
       {
         "title": "Spotted, then dropped | Wardogs",
         "rumble_url": "https://rumble.com/shorts/v7jwyqy",
@@ -1358,10 +1372,9 @@
     "archive_checked": "2026-12-26T17:05:03.115358+00:00",
     "unmatched_full": [
       "6hBOFZwuuaw",
-      "PTRKNoj4zqk",
       "ku5KhLPaamU",
       "s-njvMO57kk"
     ]
   },
-  "updated": "2026-12-26T17:05:06.077451+00:00"
+  "updated": "2026-12-26T18:05:07.416958+00:00"
 }
