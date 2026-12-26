@@ -232,7 +232,7 @@ body.follow-open{overflow:hidden}
     <div class="sub" data-i18n="sub">Military vet &amp; ex-pro Nordic biathlete. Class A iRacing (MX-5 Global Cup) and core FPS — Wardogs and Arc Raiders. The full session, including what I got wrong.</div>
     <div class="stats"><span><b id="stat-subs">12.2K</b><span data-i18n="s_total">total followers &amp; subscribers</span></span><span><b id="stat-videos">741</b><span data-i18n="s_videos">videos</span></span><span><b id="stat-views">313,127</b><span data-i18n="s_views">views</span></span><span><b id="stat-class">Class A</b>iRacing</span></div>
     <div class="ctas">
-      <a class="btn p" id="hero-latest" href="https://rumble.com/v7jj89s-round-after-round-wardogs.html" target="_blank" rel="noopener noreferrer" aria-haspopup="dialog" aria-controls="follow-dialog"><span>▶</span><span data-i18n="cta_watch">Watch the latest race</span></a>
+      <a class="btn p" id="hero-latest" href="https://rumble.com/user/Bosskronik" target="_blank" rel="noopener noreferrer" aria-haspopup="dialog" aria-controls="follow-dialog"><span>▶</span><span data-i18n="cta_watch">Watch the latest race</span></a>
       <button type="button" class="btn g" id="hero-socials" aria-haspopup="dialog" aria-controls="socials-dialog" style="cursor:pointer"><span data-i18n="socials_button">All Socials</span></button>
       <a class="btn m" href="https://www.patreon.com/15877035/join" id="cta-patreon" target="_blank" rel="noopener noreferrer"><span>★</span><span data-i18n="cta_member">Support me here</span></a>
       <a class="btn g" id="hero-tip" href="https://wallet.rumble.com/tip/u/Bosskronik" target="_blank" rel="noopener noreferrer"><span data-i18n="hero_tip">Rumble tip jar</span></a>
@@ -766,8 +766,9 @@ function updateFollowPrompt(){
       }
     }
   }
-  const url=DATA?(featured&&isRumbleWatch(featured.rumble_url)?featured.rumble_url:RUMBLE_CHANNEL):heroLatest.getAttribute('href');
-  [heroLatest,document.getElementById('follow-watch'),document.getElementById('follow-video')].forEach(a=>{
+  const url=DATA?(featured&&isRumbleWatch(featured.rumble_url)?featured.rumble_url:RUMBLE_CHANNEL):document.getElementById('follow-watch').getAttribute('href');
+  heroLatest.href=RUMBLE_CHANNEL;heroLatest.target='_blank';heroLatest.rel='noopener noreferrer';
+  [document.getElementById('follow-watch'),document.getElementById('follow-video')].forEach(a=>{
     a.href=url;a.target='_blank';a.rel='noopener noreferrer';
   });
   if(DATA){
@@ -785,11 +786,13 @@ function updateFollowPrompt(){
 heroLatest.addEventListener('click',e=>{
   if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
   if(typeof followDialog.showModal!=='function')return;
-  e.preventDefault();
-  updateFollowPrompt();
-  if(!followDialog.open)followDialog.showModal();
-  document.body.classList.add('follow-open');
-  document.getElementById('follow-watch').focus({preventScroll:true});
+  // Let the browser open the Rumble channel natively, then show the prompt here.
+  setTimeout(()=>{
+    updateFollowPrompt();
+    if(!followDialog.open)followDialog.showModal();
+    document.body.classList.add('follow-open');
+    document.getElementById('follow-channel').focus({preventScroll:true});
+  },150);
 });
 function closeFollowPrompt(){if(followDialog.open)followDialog.close();}
 followClose.addEventListener('click',closeFollowPrompt);
