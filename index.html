@@ -168,6 +168,39 @@ footer .plat a:hover{color:var(--orange)}
 .rumble-poster:hover .rumble-play,.rumble-poster:focus-visible .rumble-play{transform:scale(1.08)}
 .rumble-caption{position:absolute;left:0;right:0;bottom:0;padding:32px 18px 14px;background:linear-gradient(transparent,#000d);font-size:20px;font-weight:700}
 .morelinks a.primary-watch{background:#85c742;border-color:#85c742;color:#0e1120;font-size:15px;padding:9px 14px}
+.follow-dialog{width:min(460px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;margin:auto;padding:26px;border:1px solid #ffffff26;border-radius:16px;background:#141828;color:var(--white);box-shadow:0 24px 80px #000b;text-align:start}
+.follow-dialog::backdrop{background:#050711c7;backdrop-filter:blur(4px)}
+.follow-dialog:focus{outline:none}
+body.follow-open{overflow:hidden}
+.follow-head{display:flex;align-items:center;gap:12px;padding-inline-end:42px;margin-bottom:18px}
+.follow-head img{width:48px;height:48px;border-radius:50%;border:2px solid var(--orange);object-fit:cover}
+.follow-head h2{font-size:28px;line-height:1.05;margin:0;padding:0}
+.follow-head h2::before,.follow-head h2::after{display:none;content:none}
+.follow-close{position:absolute;top:14px;inset-inline-end:14px;width:36px;height:36px;border:1px solid #ffffff22;border-radius:50%;background:#ffffff0d;color:var(--white);font-size:24px;line-height:1;cursor:pointer}
+.follow-close:hover{background:#ffffff20}
+.follow-video{display:block;overflow:hidden;border-radius:10px;background:#0e1120;margin-bottom:16px;text-decoration:none}
+.follow-video img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.follow-video img[hidden]{display:none}
+.follow-video .follow-label{display:block;padding:10px 12px 0;color:var(--orange);font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.follow-video .follow-title{display:block;padding:3px 12px 11px;font-size:18px;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
+.follow-message{font-size:16px;line-height:1.45;color:#dce0ec;margin-bottom:20px}
+.follow-actions{display:flex;flex-direction:column;gap:10px}
+.follow-actions .btn{justify-content:center;text-align:center;transform:none;width:100%;min-height:46px}
+.follow-actions .btn>*{transform:none}
+.follow-dialog :focus-visible{outline:2px solid var(--cream);outline-offset:3px}
+@media(max-width:480px){.follow-dialog{padding:20px}.follow-head h2{font-size:24px}.follow-actions .btn{font-size:15px;letter-spacing:.5px;padding:11px 10px}}
+@media(max-height:650px){.follow-video img{display:none}}
+.follow-dialog.socials-dialog{width:min(620px,calc(100% - 32px))}
+.socials-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.socials-grid a{display:flex;align-items:center;gap:12px;min-width:0;padding:12px;border:1px solid #ffffff1f;border-radius:10px;background:#ffffff08;color:var(--white);text-decoration:none;transition:border-color .15s,background .15s}
+.socials-grid a:hover,.socials-grid a:focus-visible{border-color:var(--orange);background:#ff8a2a14}
+.socials-grid svg{width:30px;height:30px;flex:0 0 30px}
+.socials-grid .social-info{display:flex;flex-direction:column;min-width:0;flex:1}
+.socials-grid .social-name{font-size:17px;font-weight:700;line-height:1.2}
+.socials-grid .social-handle{font-size:13px;color:var(--grey);overflow-wrap:anywhere}
+.socials-grid .social-arrow{color:var(--orange);font-size:18px}
+[dir="rtl"] .socials-grid .social-arrow{transform:scaleX(-1)}
+@media(max-width:480px){.socials-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -186,9 +219,9 @@ footer .plat a:hover{color:var(--orange)}
     <div class="sub" data-i18n="sub">Military vet &amp; ex-pro Nordic biathlete. Class A iRacing (MX-5 Global Cup) and core FPS — Wardogs and Arc Raiders. The full session, including what I got wrong.</div>
     <div class="stats"><span><b id="stat-subs">12.2K</b><span data-i18n="s_total">total followers &amp; subscribers</span></span><span><b id="stat-videos">741</b><span data-i18n="s_videos">videos</span></span><span><b id="stat-views">313,127</b><span data-i18n="s_views">views</span></span><span><b id="stat-class">Class A</b>iRacing</span></div>
     <div class="ctas">
-      <a class="btn p" href="#watch"><span>▶</span><span data-i18n="cta_watch">Watch the latest race</span></a>
-      <a class="btn m" href="https://www.patreon.com/Bosskronik" id="cta-patreon"><span>★</span><span data-i18n="cta_member">Support me here</span></a>
-      <a class="btn g" href="https://rumble.com/user/Bosskronik" target="_blank" rel="noopener"><span data-i18n="cta_sub">Follow on Rumble</span></a>
+      <a class="btn p" id="hero-latest" href="https://rumble.com/v7jj89s-round-after-round-wardogs.html" target="_blank" rel="noopener noreferrer" aria-haspopup="dialog" aria-controls="follow-dialog"><span>▶</span><span data-i18n="cta_watch">Watch the latest race</span></a>
+      <a class="btn m" href="https://www.patreon.com/15877035/join" id="cta-patreon" target="_blank" rel="noopener noreferrer"><span>★</span><span data-i18n="cta_member">Support me here</span></a>
+      <button type="button" class="btn g" id="hero-socials" aria-haspopup="dialog" aria-controls="socials-dialog" style="cursor:pointer"><span data-i18n="socials_button">Follow my socials</span></button>
     </div>
   </div>
 </div>
@@ -276,6 +309,26 @@ footer .plat a:hover{color:var(--orange)}
   <div data-i18n="footer">© 2026 Bosskronik — raw sim racing and FPS. Latest videos refresh from the public Rumble feed.</div>
 </footer>
 </div>
+<dialog class="follow-dialog" id="follow-dialog" aria-labelledby="follow-heading" aria-describedby="follow-message">
+  <button type="button" class="follow-close" id="follow-close" aria-label="Close">×</button>
+  <div class="follow-head"><img src="avatar.jpg" alt=""><h2 id="follow-heading" data-i18n="follow_heading">Follow BossKronik on Rumble</h2></div>
+  <a class="follow-video" id="follow-video" href="https://rumble.com/v7jj89s-round-after-round-wardogs.html" target="_blank" rel="noopener noreferrer">
+    <img id="follow-thumb" alt="" hidden>
+    <span class="follow-label" data-i18n="follow_latest">Latest session on Rumble</span>
+    <span class="follow-title" id="follow-title" dir="auto">Round after round | Wardogs</span>
+  </a>
+  <p class="follow-message" id="follow-message" data-i18n="follow_message">Enjoying the videos? Follow BossKronik on Rumble so you don't miss the next session!</p>
+  <div class="follow-actions">
+    <a class="btn p" id="follow-watch" href="https://rumble.com/v7jj89s-round-after-round-wardogs.html" target="_blank" rel="noopener noreferrer"><span data-i18n="on_rumble">Watch on Rumble</span></a>
+    <a class="btn g" id="follow-channel" href="https://rumble.com/user/Bosskronik" target="_blank" rel="noopener noreferrer"><span data-i18n="follow_action">Follow @Bosskronik on Rumble</span></a>
+  </div>
+</dialog>
+<dialog class="follow-dialog socials-dialog" id="socials-dialog" aria-labelledby="socials-heading" aria-describedby="socials-message">
+  <button type="button" class="follow-close" id="socials-close" aria-label="Close">×</button>
+  <div class="follow-head"><img src="avatar.jpg" alt=""><h2 id="socials-heading" data-i18n="socials_button">Follow my socials</h2></div>
+  <p class="follow-message" id="socials-message" data-i18n="socials_message">Choose your favorite platforms and follow BossKronik there!</p>
+  <div class="socials-grid" id="socials-grid"></div>
+</dialog>
 
 <script>
 const I18N={
@@ -426,7 +479,9 @@ function renderWeek(){
 }
 function renderMembers(){
   const p=(DATA&&DATA.patreon)||{};
-  if(p.url){document.getElementById('cta-patreon').href=p.url;document.getElementById('m-cta').href=p.url;}
+  if(p.url){document.getElementById('m-cta').href=p.url;}
+  const support=document.getElementById('cta-patreon');
+  support.href='https://www.patreon.com/15877035/join';support.target='_blank';support.rel='noopener noreferrer';
   const list=(p.latest||[]).slice(0,4);const box=document.getElementById('mlatest');
   if(!list.length){box.hidden=true;return;}
   box.hidden=false;
@@ -576,6 +631,7 @@ function mergeFeed(){
 }
 function render(){
   if(!DATA)return;const c=DATA;
+  updateFollowPrompt();
   renderUpdated();renderStats();renderPlatforms();renderWeek();renderMembers();renderLatest();renderExtraLinks();applyMode();
   const player=document.getElementById('player');
   const poster=document.getElementById('player-fallback');
@@ -646,6 +702,8 @@ async function loadSite(){
     DATA=results[0];VIDEOS=results[1];mergeFeed();render();
   }catch(e){
     if(!DATA){
+      [heroLatest,document.getElementById('follow-watch'),document.getElementById('follow-video')].forEach(a=>{a.href=RUMBLE_CHANNEL;});
+      document.getElementById('follow-title').textContent=t('rumble_channel');
       const el=document.getElementById('latest');
       el.textContent='';
       const div=document.createElement('div');div.className='empty';
@@ -654,6 +712,145 @@ async function loadSite(){
     }
   }finally{LOADING=false;}
 }
+const FOLLOW_TEXT={
+ "en": {
+  "follow_heading": "Follow BossKronik on Rumble",
+  "follow_latest": "Latest session on Rumble",
+  "follow_message": "Enjoying the videos? Follow BossKronik on Rumble so you don't miss the next session!",
+  "follow_action": "Follow @Bosskronik on Rumble",
+  "follow_close": "Close"
+ },
+ "fr": {
+  "follow_heading": "Suivez BossKronik sur Rumble",
+  "follow_latest": "Dernière session sur Rumble",
+  "follow_message": "Vous aimez les vidéos ? Suivez BossKronik sur Rumble pour ne manquer aucune session !",
+  "follow_action": "Suivre @Bosskronik sur Rumble",
+  "follow_close": "Fermer"
+ },
+ "pt": {
+  "follow_heading": "Siga BossKronik no Rumble",
+  "follow_latest": "Sessão mais recente no Rumble",
+  "follow_message": "Está gostando dos vídeos? Siga BossKronik no Rumble para não perder a próxima sessão!",
+  "follow_action": "Seguir @Bosskronik no Rumble",
+  "follow_close": "Fechar"
+ },
+ "id": {
+  "follow_heading": "Ikuti BossKronik di Rumble",
+  "follow_latest": "Sesi terbaru di Rumble",
+  "follow_message": "Suka videonya? Ikuti BossKronik di Rumble agar tidak ketinggalan sesi berikutnya!",
+  "follow_action": "Ikuti @Bosskronik di Rumble",
+  "follow_close": "Tutup"
+ },
+ "ar": {
+  "follow_heading": "تابع BossKronik على Rumble",
+  "follow_latest": "أحدث جلسة على Rumble",
+  "follow_message": "هل تستمتع بالفيديوهات؟ تابع BossKronik على Rumble حتى لا تفوتك الجلسة القادمة!",
+  "follow_action": "تابع @Bosskronik على Rumble",
+  "follow_close": "إغلاق"
+ },
+ "ja": {
+  "follow_heading": "RumbleでBossKronikをフォロー",
+  "follow_latest": "Rumbleの最新セッション",
+  "follow_message": "動画を楽しんでいますか？RumbleでBossKronikをフォローして、次回のセッションもお見逃しなく！",
+  "follow_action": "Rumbleで@Bosskronikをフォロー",
+  "follow_close": "閉じる"
+ },
+ "es": {
+  "follow_heading": "Sigue a BossKronik en Rumble",
+  "follow_latest": "Última sesión en Rumble",
+  "follow_message": "¿Te gustan los vídeos? ¡Sigue a BossKronik en Rumble para no perderte la próxima sesión!",
+  "follow_action": "Seguir a @Bosskronik en Rumble",
+  "follow_close": "Cerrar"
+ },
+ "de": {
+  "follow_heading": "Folge BossKronik auf Rumble",
+  "follow_latest": "Neueste Session auf Rumble",
+  "follow_message": "Gefallen dir die Videos? Folge BossKronik auf Rumble, damit du keine Session verpasst!",
+  "follow_action": "@Bosskronik auf Rumble folgen",
+  "follow_close": "Schließen"
+ }
+};
+Object.keys(FOLLOW_TEXT).forEach(l=>Object.assign(I18N[l],FOLLOW_TEXT[l]));
+const heroLatest=document.getElementById('hero-latest');
+const followDialog=document.getElementById('follow-dialog');
+const followClose=document.getElementById('follow-close');
+function updateFollowPrompt(){
+  let featured=DATA&&DATA.featured;
+  if(DATA){
+    // Prefer a newer verified full session published directly on Rumble.
+    const rumbleLatest=((VIDEOS&&VIDEOS.rumble&&VIDEOS.rumble.sessions)||[]).find(r=>r&&isRumbleWatch(r.rumble_url));
+    if(rumbleLatest){
+      const currentDate=featured?Date.parse(featured.rumble_published||featured.published||''):NaN;
+      const rumbleDate=Date.parse(rumbleLatest.published||'');
+      if(!featured||!isRumbleWatch(featured.rumble_url)||(!isNaN(currentDate)&&!isNaN(rumbleDate)&&rumbleDate>currentDate)){
+        featured=asRumbleSession(rumbleLatest);
+      }
+    }
+  }
+  const url=DATA?(featured&&isRumbleWatch(featured.rumble_url)?featured.rumble_url:RUMBLE_CHANNEL):heroLatest.getAttribute('href');
+  [heroLatest,document.getElementById('follow-watch'),document.getElementById('follow-video')].forEach(a=>{
+    a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+  });
+  if(DATA){
+    document.getElementById('follow-title').textContent=featured&&isRumbleWatch(featured.rumble_url)?cleanTitle(featured.title):t('rumble_channel');
+    const im=document.getElementById('follow-thumb');
+    const th=featured&&isRumbleWatch(featured.rumble_url)?rumbleThumb(featured):null;
+    im.hidden=!th;
+    if(th){if(im.getAttribute('src')!==th)im.src=th;}else im.removeAttribute('src');
+    im.onerror=()=>{im.hidden=true;};
+  }
+  if(typeof updateSocials==='function')updateSocials();
+  followClose.setAttribute('aria-label',t('follow_close'));
+  followClose.title=t('follow_close');
+}
+heroLatest.addEventListener('click',e=>{
+  if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  if(typeof followDialog.showModal!=='function')return;
+  e.preventDefault();
+  updateFollowPrompt();
+  if(!followDialog.open)followDialog.showModal();
+  document.body.classList.add('follow-open');
+  document.getElementById('follow-watch').focus({preventScroll:true});
+});
+function closeFollowPrompt(){if(followDialog.open)followDialog.close();}
+followClose.addEventListener('click',closeFollowPrompt);
+let followBackdropDown=false;
+function outsideFollowDialog(e){
+  const r=followDialog.getBoundingClientRect();
+  return e.target===followDialog&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom);
+}
+followDialog.addEventListener('pointerdown',e=>{followBackdropDown=outsideFollowDialog(e);});
+followDialog.addEventListener('click',e=>{if(followBackdropDown&&outsideFollowDialog(e))closeFollowPrompt();followBackdropDown=false;});
+followDialog.addEventListener('close',()=>{document.body.classList.remove('follow-open');heroLatest.focus({preventScroll:true});});
+const SOCIALS_TEXT={"en":{"socials_button":"Follow my socials","socials_message":"Choose your favorite platforms and follow BossKronik there!","socials_patreon":"Join on Patreon"},"fr":{"socials_button":"Suivez mes réseaux","socials_message":"Choisissez vos plateformes préférées et suivez-y BossKronik !","socials_patreon":"Rejoindre sur Patreon"},"pt":{"socials_button":"Siga minhas redes sociais","socials_message":"Escolha suas plataformas favoritas e siga BossKronik por lá!","socials_patreon":"Entrar no Patreon"},"id":{"socials_button":"Ikuti media sosial saya","socials_message":"Pilih platform favorit Anda dan ikuti BossKronik di sana!","socials_patreon":"Gabung di Patreon"},"ar":{"socials_button":"تابع حساباتي على التواصل الاجتماعي","socials_message":"اختر منصاتك المفضلة وتابع BossKronik عليها!","socials_patreon":"انضم عبر Patreon"},"ja":{"socials_button":"SNSでフォロー","socials_message":"お気に入りのプラットフォームでBossKronikをフォローしてください！","socials_patreon":"Patreonに参加"},"es":{"socials_button":"Sigue mis redes sociales","socials_message":"¡Elige tus plataformas favoritas y sigue a BossKronik allí!","socials_patreon":"Unirse a Patreon"},"de":{"socials_button":"Folge meinen Socials","socials_message":"Wähle deine Lieblingsplattformen und folge BossKronik dort!","socials_patreon":"Auf Patreon beitreten"}};
+Object.keys(SOCIALS_TEXT).forEach(l=>Object.assign(I18N[l],SOCIALS_TEXT[l]));
+const heroSocials=document.getElementById('hero-socials');
+const socialsDialog=document.getElementById('socials-dialog');
+const socialsClose=document.getElementById('socials-close');
+function updateSocials(){
+  const socials=['rumble','youtube','tiktok','instagram','facebook','x'].map(k=>PLATFORMS.find(p=>p.k===k)).filter(Boolean);
+  socials.push({k:'patreon',n:'Patreon',h:t('socials_patreon'),url:'https://www.patreon.com/15877035/join',cl:''});
+  document.getElementById('socials-grid').innerHTML=socials.map(p=>'<a href="'+esc(p.url)+'" target="_blank" rel="noopener noreferrer" data-social="'+esc(p.k)+'">'+(ICONS[p.k]||'')+'<span class="social-info"><span class="social-name">'+esc(p.n)+'</span><span class="social-handle">'+(p.k==='patreon'?esc(p.h):'<bdi dir="ltr">'+esc(p.h)+'</bdi>')+'</span></span><span class="social-arrow" aria-hidden="true">→</span></a>').join('');
+  socialsClose.setAttribute('aria-label',t('follow_close'));
+  socialsClose.title=t('follow_close');
+}
+heroSocials.addEventListener('click',()=>{
+  updateSocials();
+  if(!socialsDialog.open)socialsDialog.showModal();
+  document.body.classList.add('follow-open');
+  socialsClose.focus({preventScroll:true});
+});
+socialsClose.addEventListener('click',()=>socialsDialog.close());
+let socialsBackdropDown=false;
+function outsideSocialsDialog(e){
+  const r=socialsDialog.getBoundingClientRect();
+  return e.target===socialsDialog&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom);
+}
+socialsDialog.addEventListener('pointerdown',e=>{socialsBackdropDown=outsideSocialsDialog(e);});
+socialsDialog.addEventListener('click',e=>{if(socialsBackdropDown&&outsideSocialsDialog(e))socialsDialog.close();socialsBackdropDown=false;});
+socialsDialog.addEventListener('close',()=>{document.body.classList.remove('follow-open');heroSocials.focus({preventScroll:true});});
+updateSocials();
+updateFollowPrompt();
 loadSite();
 setInterval(loadSite,10*60*1000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadSite();});
