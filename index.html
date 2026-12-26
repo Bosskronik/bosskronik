@@ -231,7 +231,6 @@ body.follow-open{overflow:hidden}
 <div class="watch">
   <div>
     <div class="embed"><iframe id="player" src="https://rumble.com/embed/v7hcvca/" title="Round after round | Wardogs" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe><a class="rumble-poster" id="player-fallback" href="https://rumble.com/v7jj89s-round-after-round-wardogs.html" target="_blank" rel="noopener" hidden><img id="player-thumb" alt=""><span class="rumble-play" aria-hidden="true">▶</span><span class="rumble-caption" id="player-caption"></span></a></div>
-    <div class="morelinks" id="feature-links" hidden></div>
   </div>
   <div class="side">
   <a class="nextup" id="nextup" href="https://rumble.com/v7jj7es-nothing-goes-to-plan-wardogs.html" target="_blank" rel="noopener" hidden>
@@ -288,8 +287,6 @@ body.follow-open{overflow:hidden}
 <section>
 <h2 data-i18n="h_latest">Latest videos</h2>
 <div class="drops" id="latest"><div class="empty" data-i18n="loading">Loading…</div></div>
-<div class="morelinks below" id="crosslinks" hidden></div>
-<div class="morelinks below"><a id="all-rumble" href="https://rumble.com/user/Bosskronik" target="_blank" rel="noopener" data-i18n="all_rumble">Watch all videos on Rumble →</a></div>
 </section>
 
 <section class="aff">
@@ -509,38 +506,6 @@ function renderLatest(){
       <div class="b"><div class="ti">${esc(cleanTitle(i.title))}</div><div class="mt">${esc(watchLabel)}${when?` · ${esc(when)}`:''}</div></div></a>`;
   }).join('');
 }
-function normalizeLink(l,id){
- if(!l||!l.url||!isYouTube(l.url))return l;
- const m=rumbleFor({id});
- return {...l,url:m?m.rumble_url:routeLink(l.url),i18n:m||isRumbleWatch(routeLink(l.url))?'on_rumble':'rumble_channel'};
-}
-function linkRow(links,id){
-  return (links||[]).filter(Boolean).map(l=>normalizeLink(l,id)).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(t(l.i18n||'watch_on'))}</a>`).join('');
-}
-function renderExtraLinks(){
-  const map=(DATA&&DATA.video_links)||{};
-  const featuredId=DATA&&DATA.featured&&DATA.featured.id;
-  const feature=document.getElementById('feature-links');
-  const primary=DATA&&DATA.featured?rumbleLink(DATA.featured):RUMBLE_CHANNEL;
-  let featureHtml=`<a class="primary-watch" href="${esc(primary)}" target="_blank" rel="noopener">${esc(t(primary===RUMBLE_CHANNEL?'rumble_channel':'on_rumble'))}</a>`;
-  featureHtml+=linkRow((map[featuredId]||[]).filter(l=>l&&normalizeLink(l,featuredId).url!==primary),featuredId);
-  feature.innerHTML=featureHtml;
-  feature.hidden=!featureHtml;
-  const cross=document.getElementById('crosslinks');
-  const bits=[];
-  Object.keys(map).forEach(id=>{
-    if(id===featuredId) return;
-    const known=((VIDEOS&&VIDEOS.videos)||[]).concat((VIDEOS&&VIDEOS.sessions)||[]).concat((DATA.highlights)||[]).find(v=>v.id===id);
-    const title=cleanTitle((known&&known.title)||'');
-    (map[id]||[]).forEach(original=>{
-      const l=normalizeLink(original,id);
-      if(l)bits.push(`<a href="${esc(l.url)}" target="_blank" rel="noopener">${title?esc(title)+' — ':''}${esc(t(l.i18n))}</a>`);
-    });
-  });
-  cross.innerHTML=bits.join('');
-  cross.hidden=!bits.length;
-}
-
 function isFps(s){return /wardogs|arc\s*raiders/i.test(String(s||''));}
 function itemKind(i){
   if(!i) return 'race';
@@ -632,7 +597,7 @@ function mergeFeed(){
 function render(){
   if(!DATA)return;const c=DATA;
   updateFollowPrompt();
-  renderUpdated();renderStats();renderPlatforms();renderWeek();renderMembers();renderLatest();renderExtraLinks();applyMode();
+  renderUpdated();renderStats();renderPlatforms();renderWeek();renderMembers();renderLatest();applyMode();
   const player=document.getElementById('player');
   const poster=document.getElementById('player-fallback');
   const featured=c.featured;
