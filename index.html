@@ -5,10 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BOSSKRONIK — Raw Sim Racing & FPS</title>
 <meta name="description" content="Class A iRacing, including the MX-5 Global Cup, plus Wardogs and Arc Raiders. Raw sessions on YouTube, Rumble, and Patreon.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bosskronik.github.io/bosskronik/">
 <meta property="og:title" content="BOSSKRONIK — Raw Sim Racing & FPS">
 <meta property="og:description" content="Class A iRacing — MX-5 Global Cup — plus Wardogs and Arc Raiders. The full session, including what I got wrong.">
-<meta property="og:image" content="wallpaper.jpg">
-<meta property="og:type" content="website">
+<meta property="og:image" content="https://bosskronik.github.io/bosskronik/social-preview.jpg?v=2">
+<meta property="og:image:secure_url" content="https://bosskronik.github.io/bosskronik/social-preview.jpg?v=2">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BossKronik website — Raw Sim Racing & FPS">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BOSSKRONIK — Raw Sim Racing & FPS">
+<meta name="twitter:description" content="Class A iRacing — MX-5 Global Cup — plus Wardogs and Arc Raiders. The full session, including what I got wrong.">
+<meta name="twitter:image" content="https://bosskronik.github.io/bosskronik/social-preview.jpg?v=2">
+<meta name="twitter:image:alt" content="BossKronik website — Raw Sim Racing & FPS">
 <link rel="icon" href="avatar.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800;1,900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
@@ -222,8 +233,8 @@ body.follow-open{overflow:hidden}
     <div class="stats"><span><b id="stat-subs">12.2K</b><span data-i18n="s_total">total followers &amp; subscribers</span></span><span><b id="stat-videos">741</b><span data-i18n="s_videos">videos</span></span><span><b id="stat-views">313,127</b><span data-i18n="s_views">views</span></span><span><b id="stat-class">Class A</b>iRacing</span></div>
     <div class="ctas">
       <a class="btn p" id="hero-latest" href="https://rumble.com/v7jj89s-round-after-round-wardogs.html" target="_blank" rel="noopener noreferrer" aria-haspopup="dialog" aria-controls="follow-dialog"><span>▶</span><span data-i18n="cta_watch">Watch the latest race</span></a>
+      <button type="button" class="btn g" id="hero-socials" aria-haspopup="dialog" aria-controls="socials-dialog" style="cursor:pointer"><span data-i18n="socials_button">All Socials</span></button>
       <a class="btn m" href="https://www.patreon.com/15877035/join" id="cta-patreon" target="_blank" rel="noopener noreferrer"><span>★</span><span data-i18n="cta_member">Support me here</span></a>
-      <button type="button" class="btn g" id="hero-socials" aria-haspopup="dialog" aria-controls="socials-dialog" style="cursor:pointer"><span data-i18n="socials_button">Follow my socials</span></button>
       <a class="btn g" id="hero-tip" href="https://wallet.rumble.com/tip/u/Bosskronik" target="_blank" rel="noopener noreferrer"><span data-i18n="hero_tip">Rumble tip jar</span></a>
     </div>
   </div>
@@ -325,7 +336,7 @@ body.follow-open{overflow:hidden}
 </dialog>
 <dialog class="follow-dialog socials-dialog" id="socials-dialog" aria-labelledby="socials-heading" aria-describedby="socials-message">
   <button type="button" class="follow-close" id="socials-close" aria-label="Close">×</button>
-  <div class="follow-head"><img src="avatar.jpg" alt=""><h2 id="socials-heading" data-i18n="socials_button">Follow my socials</h2></div>
+  <div class="follow-head"><img src="avatar.jpg" alt=""><h2 id="socials-heading" data-i18n="socials_button">All Socials</h2></div>
   <p class="follow-message" id="socials-message" data-i18n="socials_message">Choose your favorite platforms and follow BossKronik there!</p>
   <div class="socials-grid" id="socials-grid"></div>
 </dialog>
@@ -790,8 +801,10 @@ function outsideFollowDialog(e){
 followDialog.addEventListener('pointerdown',e=>{followBackdropDown=outsideFollowDialog(e);});
 followDialog.addEventListener('click',e=>{if(followBackdropDown&&outsideFollowDialog(e))closeFollowPrompt();followBackdropDown=false;});
 followDialog.addEventListener('close',()=>{document.body.classList.remove('follow-open');heroLatest.focus({preventScroll:true});});
-const SOCIALS_TEXT={"en":{"socials_button":"Follow my socials","socials_message":"Choose your favorite platforms and follow BossKronik there!","socials_patreon":"Join on Patreon"},"fr":{"socials_button":"Suivez mes réseaux","socials_message":"Choisissez vos plateformes préférées et suivez-y BossKronik !","socials_patreon":"Rejoindre sur Patreon"},"pt":{"socials_button":"Siga minhas redes sociais","socials_message":"Escolha suas plataformas favoritas e siga BossKronik por lá!","socials_patreon":"Entrar no Patreon"},"id":{"socials_button":"Ikuti media sosial saya","socials_message":"Pilih platform favorit Anda dan ikuti BossKronik di sana!","socials_patreon":"Gabung di Patreon"},"ar":{"socials_button":"تابع حساباتي على التواصل الاجتماعي","socials_message":"اختر منصاتك المفضلة وتابع BossKronik عليها!","socials_patreon":"انضم عبر Patreon"},"ja":{"socials_button":"SNSでフォロー","socials_message":"お気に入りのプラットフォームでBossKronikをフォローしてください！","socials_patreon":"Patreonに参加"},"es":{"socials_button":"Sigue mis redes sociales","socials_message":"¡Elige tus plataformas favoritas y sigue a BossKronik allí!","socials_patreon":"Unirse a Patreon"},"de":{"socials_button":"Folge meinen Socials","socials_message":"Wähle deine Lieblingsplattformen und folge BossKronik dort!","socials_patreon":"Auf Patreon beitreten"}};
+const SOCIALS_TEXT={"en":{"socials_button":"All Socials","socials_message":"Choose your favorite platforms and follow BossKronik there!","socials_patreon":"Join on Patreon"},"fr":{"socials_button":"Tous les réseaux","socials_message":"Choisissez vos plateformes préférées et suivez-y BossKronik !","socials_patreon":"Rejoindre sur Patreon"},"pt":{"socials_button":"Todas as redes sociais","socials_message":"Escolha suas plataformas favoritas e siga BossKronik por lá!","socials_patreon":"Entrar no Patreon"},"id":{"socials_button":"Semua media sosial","socials_message":"Pilih platform favorit Anda dan ikuti BossKronik di sana!","socials_patreon":"Gabung di Patreon"},"ar":{"socials_button":"كل حساباتي","socials_message":"اختر منصاتك المفضلة وتابع BossKronik عليها!","socials_patreon":"انضم عبر Patreon"},"ja":{"socials_button":"すべてのSNS","socials_message":"お気に入りのプラットフォームでBossKronikをフォローしてください！","socials_patreon":"Patreonに参加"},"es":{"socials_button":"Todas las redes sociales","socials_message":"¡Elige tus plataformas favoritas y sigue a BossKronik allí!","socials_patreon":"Unirse a Patreon"},"de":{"socials_button":"Alle Socials","socials_message":"Wähle deine Lieblingsplattformen und folge BossKronik dort!","socials_patreon":"Auf Patreon beitreten"}};
 Object.keys(SOCIALS_TEXT).forEach(l=>Object.assign(I18N[l],SOCIALS_TEXT[l]));
+applyStatic();
+if(DATA)applyMode();
 const heroSocials=document.getElementById('hero-socials');
 const socialsDialog=document.getElementById('socials-dialog');
 const socialsClose=document.getElementById('socials-close');
