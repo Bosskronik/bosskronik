@@ -4,10 +4,24 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7,147",
-    "videos": "742",
+    "videos": "743",
     "views": "313,127"
   },
   "videos": [
+    {
+      "id": "poBPgHNt9W4",
+      "title": "Wait for the ending | Wardogs",
+      "url": "https://www.youtube.com/watch?v=poBPgHNt9W4",
+      "thumb": "https://i.ytimg.com/vi/poBPgHNt9W4/hqdefault.jpg",
+      "published": "2026-12-26T21:30:36+00:00",
+      "format": "short",
+      "source_url": "https://www.youtube.com/shorts/poBPgHNt9W4",
+      "rumble_url": "https://rumble.com/shorts/v7k0yuq",
+      "rumble_embed_url": "https://rumble.com/embed/v7hulx8/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/49/s8/1/Y/b/8/o/Yb8oB.aiEB-small-Wait-for-the-ending-Wardogs..jpg",
+      "rumble_duration": 15,
+      "rumble_published": "2026-12-26T22:00:00+00:00"
+    },
     {
       "id": "PTRKNoj4zqk",
       "title": "Not enough gas | Wardogs",
@@ -203,20 +217,6 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/87/s8/1/e/T/X/l/eTXlB.qR4e-small-Nothing-goes-to-plan-Wardog..jpg",
       "rumble_duration": 683,
       "rumble_published": "2026-12-17T17:30:00+00:00"
-    },
-    {
-      "id": "skORUyEVddA",
-      "title": "He can't hold it in | Wardogs",
-      "url": "https://www.youtube.com/watch?v=skORUyEVddA",
-      "thumb": "https://i.ytimg.com/vi/skORUyEVddA/hqdefault.jpg",
-      "published": "2026-12-16T16:30:16+00:00",
-      "format": "short",
-      "source_url": "https://www.youtube.com/shorts/skORUyEVddA",
-      "rumble_url": "https://rumble.com/shorts/v7jj7jy",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcumg/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/cb/s8/1/-/V/X/l/-VXlB.aiEB-small-He-cant-hold-it-in-Wardogs..jpg",
-      "rumble_duration": 30,
-      "rumble_published": "2026-12-16T17:00:00+00:00"
     }
   ],
   "sessions": [
@@ -344,6 +344,16 @@
       }
     ],
     "catalog": [
+      {
+        "title": "Wait for the ending | Wardogs",
+        "rumble_url": "https://rumble.com/shorts/v7k0yuq",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/49/s8/1/Y/b/8/o/Yb8oB.aiEB-small-Wait-for-the-ending-Wardogs..jpg",
+        "duration": 15,
+        "published": "2026-12-26T22:00:00+00:00",
+        "format": "short",
+        "rumble_embed_url": "https://rumble.com/embed/v7hulx8/",
+        "verified": true
+      },
       {
         "title": "Not enough gas | Wardogs",
         "rumble_url": "https://rumble.com/v7k15ym-not-enough-gas-wardogs.html",
@@ -1376,5 +1386,5 @@
       "s-njvMO57kk"
     ]
   },
-  "updated": "2026-12-26T18:05:07.416958+00:00"
+  "updated": "2026-12-26T22:05:06.740344+00:00"
 }
