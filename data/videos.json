@@ -4,7 +4,7 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7,147",
-    "videos": "741",
+    "videos": "742",
     "views": "313,127"
   },
   "videos": [
@@ -221,6 +221,16 @@
   ],
   "sessions": [
     {
+      "id": "PTRKNoj4zqk",
+      "title": "Not enough gas | Wardogs",
+      "url": "https://www.youtube.com/watch?v=PTRKNoj4zqk",
+      "thumb": "https://i.ytimg.com/vi/PTRKNoj4zqk/hqdefault.jpg",
+      "format": "long",
+      "rumble_url": null,
+      "rumble_embed_url": null,
+      "rumble_thumbnail": null
+    },
+    {
       "id": "JQTNJJI44Ms",
       "title": "Round after round | Wardogs",
       "url": "https://www.youtube.com/watch?v=JQTNJJI44Ms",
@@ -267,18 +277,6 @@
       "rumble_url": null,
       "rumble_embed_url": null,
       "rumble_thumbnail": null
-    },
-    {
-      "id": "S-09LMkyV3U",
-      "title": "558 m Felt Far. Then I Hit 705 m | Wardogs",
-      "url": "https://www.youtube.com/watch?v=S-09LMkyV3U",
-      "thumb": "https://i.ytimg.com/vi/S-09LMkyV3U/hqdefault.jpg",
-      "format": "long",
-      "rumble_url": "https://rumble.com/v7jjbss-558-m-felt-far.-then-i-hit-705-m-wardogs.html",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcyva/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/fb/s8/1/8/f/Z/l/8fZlB.qR4e-small-558-m-Felt-Far.-Then-I-Hit-..jpg",
-      "rumble_duration": 355,
-      "rumble_published": "2026-12-08T23:00:00+00:00"
     }
   ],
   "rumble": {
@@ -1357,12 +1355,13 @@
         "format": "long"
       }
     ],
-    "archive_checked": "2026-12-26T16:56:34.307008+00:00",
+    "archive_checked": "2026-12-26T17:05:03.115358+00:00",
     "unmatched_full": [
       "6hBOFZwuuaw",
+      "PTRKNoj4zqk",
       "ku5KhLPaamU",
       "s-njvMO57kk"
     ]
   },
-  "updated": "2026-12-26T16:56:39.362588+00:00"
+  "updated": "2026-12-26T17:05:06.077451+00:00"
 }
