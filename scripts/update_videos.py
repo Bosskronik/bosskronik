@@ -58,7 +58,7 @@ def clean_title(title: str) -> str:
     return cleaned.strip(" -|")
 
 
-def video_record(video_id: str, title: str, published: str | None = None) -> dict:
+def video_record(video_id: str, title: str, published: str | None = None, format: str | None = None) -> dict:
     record = {
         "id": video_id,
         "title": clean_title(title),
@@ -67,6 +67,8 @@ def video_record(video_id: str, title: str, published: str | None = None) -> dic
     }
     if published:
         record["published"] = published
+    if format:
+        record["format"] = format
     return record
 
 
@@ -79,7 +81,13 @@ def parse_rss(payload: bytes) -> list[dict]:
         published = (entry.findtext("atom:published", default="", namespaces=NS) or "").strip()
         if not video_id or not title:
             continue
-        videos.append(video_record(video_id, title, published or None))
+        link = entry.find("atom:link", NS)
+        href = link.attrib.get("href", "") if link is not None else ""
+        fmt = "short" if "/shorts/" in href else ("long" if "/watch" in href else None)
+        record = video_record(video_id, title, published or None, fmt)
+        if href:
+            record["source_url"] = href
+        videos.append(record)
     return videos
 
 
@@ -150,7 +158,7 @@ def parse_videos_page(html: str) -> list[dict]:
                 video_id = next((item for item in video_ids if item not in seen), "")
                 if video_id and title:
                     seen.add(video_id)
-                    found.append(video_record(video_id, title))
+                    found.append(video_record(video_id, title, format="long"))
             for value in node.values():
                 walk(value)
         elif isinstance(node, list):
@@ -169,10 +177,17 @@ def parse_channel_counts(*pages: str) -> dict:
         "videos": r'"content":"([\d.,]+) videos"',
         "views": r'"viewCountText":"([\d.,]+) views"',
     }
+    fallbacks = {
+        "subs": r'"subscriberCountText"\s*:\s*"([\d.,]+[KMB]?) subscribers"',
+        "videos": r'"videoCountText"\s*:\s*"([\d.,]+) videos"',
+        "views": r'"viewCountText"\s*:\s*"([\d.,]+) views"',
+    }
     for key, pattern in patterns.items():
-        match = re.search(pattern, combined)
+        match = re.search(pattern, combined, re.IGNORECASE)
+        if not match:
+            match = re.search(fallbacks[key], combined, re.IGNORECASE)
         if match:
-            counts[key] = match.group(1)
+            counts[key] = match.group(1).upper() if key == "subs" else match.group(1)
     return counts
 
 
@@ -188,6 +203,7 @@ def load_existing() -> dict:
 def signature(payload: dict) -> str:
     stable = {
         "videos": payload.get("videos") or [],
+        "sessions": payload.get("sessions") or [],
         "channel": payload.get("channel") or {},
     }
     return json.dumps(stable, ensure_ascii=False, sort_keys=True)
@@ -223,6 +239,27 @@ def main() -> int:
             print(f"Channel counts skipped ({about_error}).", file=sys.stderr)
 
     existing = load_existing()
+    shorts = {v["id"] for v in videos if v.get("format") == "short"}
+    sessions = []
+    if fetched_via == "channel-videos-page":
+        sessions = [dict(v, format="long") for v in videos if v["id"] not in shorts]
+    else:
+        try:
+            page = fetch(VIDEOS_PAGE).decode("utf-8", "replace")
+            by_id = {v["id"]: v for v in videos}
+            for v in parse_videos_page(page):
+                if v["id"] not in shorts:
+                    sessions.append(dict(by_id.get(v["id"], v), format="long"))
+        except Exception as error:
+            print(f"Long-form videos page skipped ({error}).", file=sys.stderr)
+    if not sessions:
+        # Preserve previously verified sessions; never promote a Short.
+        previous = list(existing.get("sessions") or [])
+        known = {v["id"] for v in previous}
+        candidates = [v for v in videos if v.get("format") == "long" and v["id"] not in known]
+        sessions = candidates + previous
+        sessions = [v for v in sessions if v.get("id") not in shorts and v.get("format") == "long"]
+    sessions = sessions[:5]
     channel = dict(existing.get("channel") or {})
     channel.update(counts)
     videos = videos[:15]
@@ -232,6 +269,7 @@ def main() -> int:
         "fetched_via": fetched_via,
         "channel": channel,
         "videos": videos,
+        "sessions": sessions,
     }
     if existing and signature(existing) == signature(payload):
         print(f"No change ({len(videos)} public videos via {fetched_via}).")

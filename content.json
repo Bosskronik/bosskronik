@@ -1,32 +1,32 @@
 {
   "stats": {
-    "subs": "7.19K",
-    "videos": 643,
-    "views": "282,327",
+    "subs": 7147,
+    "videos": 741,
+    "views": "313,127",
     "iracing_class": "Class A",
     "platforms": {
       "youtube": {
-        "count": "7.19K",
+        "count": "7,147",
         "label": "subscribers"
       },
       "tiktok": {
-        "count": "4,832",
+        "count": "4,806",
         "label": "followers"
       },
       "facebook": {
-        "count": "43",
+        "count": "58",
         "label": "followers"
       },
       "x": {
-        "count": "27",
+        "count": "32",
         "label": "followers"
       },
       "instagram": {
-        "count": 98,
+        "count": "97",
         "label": "followers"
       },
       "rumble": {
-        "count": 24,
+        "count": "24",
         "label": "followers"
       },
       "patreon": {
@@ -64,5 +64,6 @@
       }
     ]
   },
-  "site_version": 7
+  "site_version": 7,
+  "updated": "2026-12-26T16:36:44.372763+00:00"
 }

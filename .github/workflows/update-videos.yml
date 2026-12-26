@@ -1,9 +1,7 @@
 name: Update latest videos
 
 on:
-  schedule:
-    # Every 6 hours. GitHub can start a scheduled run a few minutes late.
-    - cron: "0 */6 * * *"
+  # PC2 (TheBeast2) is the single automatic writer.
   workflow_dispatch:
 
 permissions:
