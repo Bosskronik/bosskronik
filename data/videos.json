@@ -1,7 +1,7 @@
 {
   "channel_id": "UCQzwqsRr5IfwatqzGlUWxyg",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQzwqsRr5IfwatqzGlUWxyg",
-  "fetched_via": "channel-videos-page",
+  "fetched_via": "rss",
   "channel": {
     "subs": "7.14K",
     "videos": "727",
@@ -9,95 +9,110 @@
   },
   "videos": [
     {
+      "id": "oyVfh7uRopQ",
+      "title": "Spotted, then dropped | Wardogs",
+      "url": "https://www.youtube.com/watch?v=oyVfh7uRopQ",
+      "thumb": "https://i.ytimg.com/vi/oyVfh7uRopQ/hqdefault.jpg",
+      "published": "2026-12-24T16:30:08+00:00"
+    },
+    {
+      "id": "52iBGplg1w8",
+      "title": "Every drop brings a payout | Wardogs",
+      "url": "https://www.youtube.com/watch?v=52iBGplg1w8",
+      "thumb": "https://i.ytimg.com/vi/52iBGplg1w8/hqdefault.jpg",
+      "published": "2026-12-23T16:30:34+00:00"
+    },
+    {
+      "id": "9qOLZFiCTh8",
+      "title": "Back in the fight | Wardogs",
+      "url": "https://www.youtube.com/watch?v=9qOLZFiCTh8",
+      "thumb": "https://i.ytimg.com/vi/9qOLZFiCTh8/hqdefault.jpg",
+      "published": "2026-12-22T21:30:16+00:00"
+    },
+    {
       "id": "JQTNJJI44Ms",
       "title": "Round after round | Wardogs",
       "url": "https://www.youtube.com/watch?v=JQTNJJI44Ms",
-      "thumb": "https://i.ytimg.com/vi/JQTNJJI44Ms/hqdefault.jpg"
+      "thumb": "https://i.ytimg.com/vi/JQTNJJI44Ms/hqdefault.jpg",
+      "published": "2026-12-22T17:00:38+00:00"
+    },
+    {
+      "id": "0wtRBcWjvz8",
+      "title": "His reaction says it all | Wardogs",
+      "url": "https://www.youtube.com/watch?v=0wtRBcWjvz8",
+      "thumb": "https://i.ytimg.com/vi/0wtRBcWjvz8/hqdefault.jpg",
+      "published": "2026-12-21T16:30:31+00:00"
+    },
+    {
+      "id": "nTzkg22tyN4",
+      "title": "Right in the moment | Wardogs",
+      "url": "https://www.youtube.com/watch?v=nTzkg22tyN4",
+      "thumb": "https://i.ytimg.com/vi/nTzkg22tyN4/hqdefault.jpg",
+      "published": "2026-12-20T21:30:33+00:00"
+    },
+    {
+      "id": "jlXgDpbpuQM",
+      "title": "The whole street erupts | Wardogs",
+      "url": "https://www.youtube.com/watch?v=jlXgDpbpuQM",
+      "thumb": "https://i.ytimg.com/vi/jlXgDpbpuQM/hqdefault.jpg",
+      "published": "2026-12-20T16:30:04+00:00"
+    },
+    {
+      "id": "MchEURluki8",
+      "title": "The squad reacts | Wardogs",
+      "url": "https://www.youtube.com/watch?v=MchEURluki8",
+      "thumb": "https://i.ytimg.com/vi/MchEURluki8/hqdefault.jpg",
+      "published": "2026-12-19T21:30:27+00:00"
+    },
+    {
+      "id": "jUPL-XzvJmk",
+      "title": "No place to hide | Wardogs",
+      "url": "https://www.youtube.com/watch?v=jUPL-XzvJmk",
+      "thumb": "https://i.ytimg.com/vi/jUPL-XzvJmk/hqdefault.jpg",
+      "published": "2026-12-19T16:30:17+00:00"
+    },
+    {
+      "id": "WVO-HU1gAUY",
+      "title": "Listen to this reaction | Wardogs",
+      "url": "https://www.youtube.com/watch?v=WVO-HU1gAUY",
+      "thumb": "https://i.ytimg.com/vi/WVO-HU1gAUY/hqdefault.jpg",
+      "published": "2026-12-18T21:30:10+00:00"
+    },
+    {
+      "id": "tLYkzwyYo1g",
+      "title": "Under fire | Wardogs",
+      "url": "https://www.youtube.com/watch?v=tLYkzwyYo1g",
+      "thumb": "https://i.ytimg.com/vi/tLYkzwyYo1g/hqdefault.jpg",
+      "published": "2026-12-18T16:30:34+00:00"
+    },
+    {
+      "id": "SGVOmQqbHys",
+      "title": "Everything at once | Wardogs",
+      "url": "https://www.youtube.com/watch?v=SGVOmQqbHys",
+      "thumb": "https://i.ytimg.com/vi/SGVOmQqbHys/hqdefault.jpg",
+      "published": "2026-12-17T21:30:22+00:00"
     },
     {
       "id": "biAVCyPXLYA",
       "title": "Nothing goes to plan | Wardogs",
       "url": "https://www.youtube.com/watch?v=biAVCyPXLYA",
-      "thumb": "https://i.ytimg.com/vi/biAVCyPXLYA/hqdefault.jpg"
+      "thumb": "https://i.ytimg.com/vi/biAVCyPXLYA/hqdefault.jpg",
+      "published": "2026-12-17T17:00:38+00:00"
     },
     {
-      "id": "ku5KhLPaamU",
-      "title": "\"I've been waiting the whole game for that.\" | Wardogs",
-      "url": "https://www.youtube.com/watch?v=ku5KhLPaamU",
-      "thumb": "https://i.ytimg.com/vi/ku5KhLPaamU/hqdefault.jpg"
+      "id": "skORUyEVddA",
+      "title": "He can't hold it in | Wardogs",
+      "url": "https://www.youtube.com/watch?v=skORUyEVddA",
+      "thumb": "https://i.ytimg.com/vi/skORUyEVddA/hqdefault.jpg",
+      "published": "2026-12-16T16:30:16+00:00"
     },
     {
-      "id": "s-njvMO57kk",
-      "title": "\"Behind you, big boss!\" | Wardogs",
-      "url": "https://www.youtube.com/watch?v=s-njvMO57kk",
-      "thumb": "https://i.ytimg.com/vi/s-njvMO57kk/hqdefault.jpg"
-    },
-    {
-      "id": "S-09LMkyV3U",
-      "title": "558 m Felt Far. Then I Hit 705 m | Wardogs",
-      "url": "https://www.youtube.com/watch?v=S-09LMkyV3U",
-      "thumb": "https://i.ytimg.com/vi/S-09LMkyV3U/hqdefault.jpg"
-    },
-    {
-      "id": "arwNbHZX6qc",
-      "title": "They're on the ground | Wardogs",
-      "url": "https://www.youtube.com/watch?v=arwNbHZX6qc",
-      "thumb": "https://i.ytimg.com/vi/arwNbHZX6qc/hqdefault.jpg"
-    },
-    {
-      "id": "kkaSvM9-9SU",
-      "title": "Out of Gas, Lou Flew In Fuel… Then an Enemy Chopper Showed Up | Wardogs",
-      "url": "https://www.youtube.com/watch?v=kkaSvM9-9SU",
-      "thumb": "https://i.ytimg.com/vi/kkaSvM9-9SU/hqdefault.jpg"
-    },
-    {
-      "id": "CPK7RQazhNw",
-      "title": "705 Meters Out, One Bullet | Wardogs",
-      "url": "https://www.youtube.com/watch?v=CPK7RQazhNw",
-      "thumb": "https://i.ytimg.com/vi/CPK7RQazhNw/hqdefault.jpg"
-    },
-    {
-      "id": "6rTLrWs4J4w",
-      "title": "Long Shot After Long Shot, All the Way to 1st Place | Wardogs",
-      "url": "https://www.youtube.com/watch?v=6rTLrWs4J4w",
-      "thumb": "https://i.ytimg.com/vi/6rTLrWs4J4w/hqdefault.jpg"
-    },
-    {
-      "id": "6HhJDnN5yug",
-      "title": "They Stripped Me and Let Me Go. I Went Back In | Wardogs",
-      "url": "https://www.youtube.com/watch?v=6HhJDnN5yug",
-      "thumb": "https://i.ytimg.com/vi/6HhJDnN5yug/hqdefault.jpg"
-    },
-    {
-      "id": "3MNidrpHcrY",
-      "title": "205 m Through the Trees, Then the Laugh | Wardogs",
-      "url": "https://www.youtube.com/watch?v=3MNidrpHcrY",
-      "thumb": "https://i.ytimg.com/vi/3MNidrpHcrY/hqdefault.jpg"
-    },
-    {
-      "id": "9dN-5ZinCG8",
-      "title": "Mid Heli Fight, Then a 217 m Hit | Wardogs Season 3",
-      "url": "https://www.youtube.com/watch?v=9dN-5ZinCG8",
-      "thumb": "https://i.ytimg.com/vi/9dN-5ZinCG8/hqdefault.jpg"
-    },
-    {
-      "id": "UT9zQ6yUnXQ",
-      "title": "\"You just got reported by 10 people.\" A Few Days Later… | Wardogs Season 3",
-      "url": "https://www.youtube.com/watch?v=UT9zQ6yUnXQ",
-      "thumb": "https://i.ytimg.com/vi/UT9zQ6yUnXQ/hqdefault.jpg"
-    },
-    {
-      "id": "ehyejtKi8Dc",
-      "title": "700 m Kill Confirmed, Then I Went Back | Wardogs",
-      "url": "https://www.youtube.com/watch?v=ehyejtKi8Dc",
-      "thumb": "https://i.ytimg.com/vi/ehyejtKi8Dc/hqdefault.jpg"
-    },
-    {
-      "id": "22LEe4zW-xk",
-      "title": "I Almost Quit My Rookie Year. Then I Kept Going | MX-5 Cup",
-      "url": "https://www.youtube.com/watch?v=22LEe4zW-xk",
-      "thumb": "https://i.ytimg.com/vi/22LEe4zW-xk/hqdefault.jpg"
+      "id": "sbdd7zoHg3A",
+      "title": "Pure disbelief | Wardogs",
+      "url": "https://www.youtube.com/watch?v=sbdd7zoHg3A",
+      "thumb": "https://i.ytimg.com/vi/sbdd7zoHg3A/hqdefault.jpg",
+      "published": "2026-12-15T21:30:37+00:00"
     }
   ],
-  "updated": "2026-12-26T04:49:07.204320+00:00"
+  "updated": "2026-12-26T12:32:31.610875+00:00"
 }
