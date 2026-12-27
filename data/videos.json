@@ -4,10 +4,24 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7,147",
-    "videos": "743",
-    "views": "313,158"
+    "videos": "744",
+    "views": "313,178"
   },
   "videos": [
+    {
+      "id": "uSeDYAzur5I",
+      "title": "LET ME IN! | Wardogs",
+      "url": "https://www.youtube.com/watch?v=uSeDYAzur5I",
+      "thumb": "https://i.ytimg.com/vi/uSeDYAzur5I/hqdefault.jpg",
+      "published": "2026-12-27T16:30:25+00:00",
+      "format": "short",
+      "source_url": "https://www.youtube.com/shorts/uSeDYAzur5I",
+      "rumble_url": "https://rumble.com/shorts/v7k0z96",
+      "rumble_embed_url": "https://rumble.com/embed/v7humbo/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/da/s8/1/6/j/8/o/6j8oB.aiEB-small-LET-ME-IN-Wardogs..jpg",
+      "rumble_duration": 15,
+      "rumble_published": "2026-12-27T17:00:00+00:00"
+    },
     {
       "id": "poBPgHNt9W4",
       "title": "Wait for the ending | Wardogs",
@@ -203,20 +217,6 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/69/s8/1/W/0/X/l/W0XlB.aiEB-small-Everything-at-once-Wardogs..jpg",
       "rumble_duration": 28,
       "rumble_published": "2026-12-17T22:00:00+00:00"
-    },
-    {
-      "id": "biAVCyPXLYA",
-      "title": "Nothing goes to plan | Wardogs",
-      "url": "https://www.youtube.com/watch?v=biAVCyPXLYA",
-      "thumb": "https://i.ytimg.com/vi/biAVCyPXLYA/hqdefault.jpg",
-      "published": "2026-12-17T17:00:38+00:00",
-      "format": "long",
-      "source_url": "https://www.youtube.com/watch?v=biAVCyPXLYA",
-      "rumble_url": "https://rumble.com/v7jj7es-nothing-goes-to-plan-wardogs.html",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcuha/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/87/s8/1/e/T/X/l/eTXlB.qR4e-small-Nothing-goes-to-plan-Wardog..jpg",
-      "rumble_duration": 683,
-      "rumble_published": "2026-12-17T17:30:00+00:00"
     }
   ],
   "sessions": [
@@ -253,9 +253,7 @@
       "title": "Nothing goes to plan | Wardogs",
       "url": "https://www.youtube.com/watch?v=biAVCyPXLYA",
       "thumb": "https://i.ytimg.com/vi/biAVCyPXLYA/hqdefault.jpg",
-      "published": "2026-12-17T17:00:38+00:00",
       "format": "long",
-      "source_url": "https://www.youtube.com/watch?v=biAVCyPXLYA",
       "rumble_url": "https://rumble.com/v7jj7es-nothing-goes-to-plan-wardogs.html",
       "rumble_embed_url": "https://rumble.com/embed/v7hcuha/",
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/87/s8/1/e/T/X/l/eTXlB.qR4e-small-Nothing-goes-to-plan-Wardog..jpg",
@@ -344,6 +342,16 @@
       }
     ],
     "catalog": [
+      {
+        "title": "LET ME IN! | Wardogs",
+        "rumble_url": "https://rumble.com/shorts/v7k0z96",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/da/s8/1/6/j/8/o/6j8oB.aiEB-small-LET-ME-IN-Wardogs..jpg",
+        "duration": 15,
+        "published": "2026-12-27T17:00:00+00:00",
+        "format": "short",
+        "rumble_embed_url": "https://rumble.com/embed/v7humbo/",
+        "verified": true
+      },
       {
         "title": "Wait for the ending | Wardogs",
         "rumble_url": "https://rumble.com/shorts/v7k0yuq",
@@ -1389,12 +1397,12 @@
         "format": "long"
       }
     ],
-    "archive_checked": "2026-12-26T17:05:03.115358+00:00",
+    "archive_checked": "2026-12-27T17:05:04.291820+00:00",
     "unmatched_full": [
       "6hBOFZwuuaw",
       "ku5KhLPaamU",
       "s-njvMO57kk"
     ]
   },
-  "updated": "2026-12-27T10:05:07.100069+00:00"
+  "updated": "2026-12-27T17:05:07.955035+00:00"
 }
