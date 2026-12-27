@@ -4,10 +4,24 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7,147",
-    "videos": "744",
+    "videos": "745",
     "views": "313,178"
   },
   "videos": [
+    {
+      "id": "dxtJzVSmXIo",
+      "title": "7 Wardogs Tips I Learned the Hard Way",
+      "url": "https://www.youtube.com/watch?v=dxtJzVSmXIo",
+      "thumb": "https://i.ytimg.com/vi/dxtJzVSmXIo/hqdefault.jpg",
+      "published": "2026-12-27T22:30:15+00:00",
+      "format": "long",
+      "source_url": "https://www.youtube.com/watch?v=dxtJzVSmXIo",
+      "rumble_url": "https://rumble.com/v7knae8-7-wardogs-tips-i-learned-the-hard-way.html",
+      "rumble_embed_url": "https://rumble.com/embed/v7igxgq/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/b1/s8/1/G/r/6/s/Gr6sB.qR4e-small-7-Wardogs-Tips-I-Learned-th..jpg",
+      "rumble_duration": 705,
+      "rumble_published": "2026-12-27T23:00:00+00:00"
+    },
     {
       "id": "uSeDYAzur5I",
       "title": "LET ME IN! | Wardogs",
@@ -203,23 +217,23 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/7c/s8/1/M/4/X/l/M4XlB.aiEB-small-Under-fire-Wardogs..jpg",
       "rumble_duration": 45,
       "rumble_published": "2026-12-18T17:00:00+00:00"
-    },
-    {
-      "id": "SGVOmQqbHys",
-      "title": "Everything at once | Wardogs",
-      "url": "https://www.youtube.com/watch?v=SGVOmQqbHys",
-      "thumb": "https://i.ytimg.com/vi/SGVOmQqbHys/hqdefault.jpg",
-      "published": "2026-12-17T21:30:22+00:00",
-      "format": "short",
-      "source_url": "https://www.youtube.com/shorts/SGVOmQqbHys",
-      "rumble_url": "https://rumble.com/shorts/v7jj7sg",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcuuy/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/69/s8/1/W/0/X/l/W0XlB.aiEB-small-Everything-at-once-Wardogs..jpg",
-      "rumble_duration": 28,
-      "rumble_published": "2026-12-17T22:00:00+00:00"
     }
   ],
   "sessions": [
+    {
+      "id": "dxtJzVSmXIo",
+      "title": "7 Wardogs Tips I Learned the Hard Way",
+      "url": "https://www.youtube.com/watch?v=dxtJzVSmXIo",
+      "thumb": "https://i.ytimg.com/vi/dxtJzVSmXIo/hqdefault.jpg",
+      "published": "2026-12-27T22:30:15+00:00",
+      "format": "long",
+      "source_url": "https://www.youtube.com/watch?v=dxtJzVSmXIo",
+      "rumble_url": "https://rumble.com/v7knae8-7-wardogs-tips-i-learned-the-hard-way.html",
+      "rumble_embed_url": "https://rumble.com/embed/v7igxgq/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/b1/s8/1/G/r/6/s/Gr6sB.qR4e-small-7-Wardogs-Tips-I-Learned-th..jpg",
+      "rumble_duration": 705,
+      "rumble_published": "2026-12-27T23:00:00+00:00"
+    },
     {
       "id": "PTRKNoj4zqk",
       "title": "Not enough gas | Wardogs",
@@ -269,16 +283,6 @@
       "rumble_url": null,
       "rumble_embed_url": null,
       "rumble_thumbnail": null
-    },
-    {
-      "id": "s-njvMO57kk",
-      "title": "\"Behind you, big boss!\" | Wardogs",
-      "url": "https://www.youtube.com/watch?v=s-njvMO57kk",
-      "thumb": "https://i.ytimg.com/vi/s-njvMO57kk/hqdefault.jpg",
-      "format": "long",
-      "rumble_url": null,
-      "rumble_embed_url": null,
-      "rumble_thumbnail": null
     }
   ],
   "rumble": {
@@ -295,6 +299,15 @@
       }
     ],
     "sessions": [
+      {
+        "title": "7 Wardogs Tips I Learned the Hard Way",
+        "rumble_url": "https://rumble.com/v7knae8-7-wardogs-tips-i-learned-the-hard-way.html",
+        "rumble_embed_url": "https://rumble.com/embed/v7igxgq/",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/b1/s8/1/G/r/6/s/Gr6sB.qR4e-small-7-Wardogs-Tips-I-Learned-th..jpg",
+        "duration": 705,
+        "published": "2026-12-27T23:00:00+00:00",
+        "format": "long"
+      },
       {
         "title": "Not enough gas | Wardogs",
         "rumble_url": "https://rumble.com/v7k15ym-not-enough-gas-wardogs.html",
@@ -330,18 +343,19 @@
         "duration": 918,
         "published": "2026-12-13T17:30:00+00:00",
         "format": "long"
-      },
-      {
-        "title": "When it all goes sideways | Wardogs",
-        "rumble_url": "https://rumble.com/v7jj382-when-it-all-goes-sideways-wardogs.html",
-        "rumble_embed_url": "https://rumble.com/embed/v7hcqak/",
-        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/f4/s8/1/s/y/W/l/syWlB.qR4e-small-When-it-all-goes-sideways-W..jpg",
-        "duration": 918,
-        "published": "2026-12-11T17:30:00+00:00",
-        "format": "long"
       }
     ],
     "catalog": [
+      {
+        "title": "7 Wardogs Tips I Learned the Hard Way",
+        "rumble_url": "https://rumble.com/v7knae8-7-wardogs-tips-i-learned-the-hard-way.html",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/b1/s8/1/G/r/6/s/Gr6sB.qR4e-small-7-Wardogs-Tips-I-Learned-th..jpg",
+        "duration": 705,
+        "published": "2026-12-27T23:00:00+00:00",
+        "format": "long",
+        "rumble_embed_url": "https://rumble.com/embed/v7igxgq/",
+        "verified": true
+      },
       {
         "title": "LET ME IN! | Wardogs",
         "rumble_url": "https://rumble.com/shorts/v7k0z96",
@@ -1400,9 +1414,8 @@
     "archive_checked": "2026-12-27T17:05:04.291820+00:00",
     "unmatched_full": [
       "6hBOFZwuuaw",
-      "ku5KhLPaamU",
-      "s-njvMO57kk"
+      "ku5KhLPaamU"
     ]
   },
-  "updated": "2026-12-27T17:05:07.955035+00:00"
+  "updated": "2026-12-27T23:05:08.396288+00:00"
 }
