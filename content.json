@@ -1,12 +1,12 @@
 {
   "stats": {
-    "subs": 7147,
+    "subs": 7146,
     "videos": 745,
     "views": "313,773",
     "iracing_class": "Class A",
     "platforms": {
       "youtube": {
-        "count": "7,147",
+        "count": "7,146",
         "label": "subscribers"
       },
       "tiktok": {
@@ -65,5 +65,5 @@
     ]
   },
   "site_version": 7,
-  "updated": "2026-12-28T14:05:06.905952+00:00"
+  "updated": "2026-12-28T15:05:08.582008+00:00"
 }
