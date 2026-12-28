@@ -2,7 +2,7 @@
   "stats": {
     "subs": 7147,
     "videos": 745,
-    "views": "313,701",
+    "views": "313,773",
     "iracing_class": "Class A",
     "platforms": {
       "youtube": {
@@ -18,7 +18,7 @@
         "label": "followers"
       },
       "x": {
-        "count": "32",
+        "count": "31",
         "label": "followers"
       },
       "instagram": {
@@ -65,5 +65,5 @@
     ]
   },
   "site_version": 7,
-  "updated": "2026-12-28T08:05:06.140312+00:00"
+  "updated": "2026-12-28T14:05:06.905952+00:00"
 }
