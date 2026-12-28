@@ -4,10 +4,22 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7,146",
-    "videos": "746",
+    "videos": "747",
     "views": "313,773"
   },
   "videos": [
+    {
+      "id": "62NL13r5-j4",
+      "title": "\"Oh, nice shot!\" He was parachuting | Wardogs",
+      "url": "https://www.youtube.com/watch?v=62NL13r5-j4",
+      "thumb": "https://i.ytimg.com/vi/62NL13r5-j4/hqdefault.jpg",
+      "published": "2026-12-28T19:00:12+00:00",
+      "format": "short",
+      "source_url": "https://www.youtube.com/shorts/62NL13r5-j4",
+      "rumble_url": null,
+      "rumble_embed_url": null,
+      "rumble_thumbnail": null
+    },
     {
       "id": "st3STeAs_FE",
       "title": "You're not going to sit quietly tonight? | Wardogs",
@@ -203,20 +215,6 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/d4/s8/1/2/-/X/l/2-XlB.aiEB-small-No-place-to-hide-Wardogs..jpg",
       "rumble_duration": 16,
       "rumble_published": "2026-12-19T17:00:00+00:00"
-    },
-    {
-      "id": "WVO-HU1gAUY",
-      "title": "Listen to this reaction | Wardogs",
-      "url": "https://www.youtube.com/watch?v=WVO-HU1gAUY",
-      "thumb": "https://i.ytimg.com/vi/WVO-HU1gAUY/hqdefault.jpg",
-      "published": "2026-12-18T21:30:10+00:00",
-      "format": "short",
-      "source_url": "https://www.youtube.com/shorts/WVO-HU1gAUY",
-      "rumble_url": "https://rumble.com/shorts/v7jj84y",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcv7g/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/93/s8/1/Y/7/X/l/Y7XlB.aiEB-small-Listen-to-this-reaction-War..jpg",
-      "rumble_duration": 15,
-      "rumble_published": "2026-12-18T22:00:00+00:00"
     }
   ],
   "sessions": [
@@ -1430,5 +1428,5 @@
       "6hBOFZwuuaw"
     ]
   },
-  "updated": "2026-12-28T18:05:07.886698+00:00"
+  "updated": "2026-12-28T19:05:08.552330+00:00"
 }
