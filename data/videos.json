@@ -4,10 +4,22 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7,146",
-    "videos": "745",
+    "videos": "746",
     "views": "313,773"
   },
   "videos": [
+    {
+      "id": "st3STeAs_FE",
+      "title": "You're not going to sit quietly tonight? | Wardogs",
+      "url": "https://www.youtube.com/watch?v=st3STeAs_FE",
+      "thumb": "https://i.ytimg.com/vi/st3STeAs_FE/hqdefault.jpg",
+      "published": "2026-12-28T17:00:09+00:00",
+      "format": "long",
+      "source_url": "https://www.youtube.com/watch?v=st3STeAs_FE",
+      "rumble_url": null,
+      "rumble_embed_url": null,
+      "rumble_thumbnail": null
+    },
     {
       "id": "dxtJzVSmXIo",
       "title": "7 Wardogs Tips I Learned the Hard Way",
@@ -203,23 +215,21 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/93/s8/1/Y/7/X/l/Y7XlB.aiEB-small-Listen-to-this-reaction-War..jpg",
       "rumble_duration": 15,
       "rumble_published": "2026-12-18T22:00:00+00:00"
-    },
-    {
-      "id": "tLYkzwyYo1g",
-      "title": "Under fire | Wardogs",
-      "url": "https://www.youtube.com/watch?v=tLYkzwyYo1g",
-      "thumb": "https://i.ytimg.com/vi/tLYkzwyYo1g/hqdefault.jpg",
-      "published": "2026-12-18T16:30:34+00:00",
-      "format": "short",
-      "source_url": "https://www.youtube.com/shorts/tLYkzwyYo1g",
-      "rumble_url": "https://rumble.com/shorts/v7jj7za",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcv1s/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/7c/s8/1/M/4/X/l/M4XlB.aiEB-small-Under-fire-Wardogs..jpg",
-      "rumble_duration": 45,
-      "rumble_published": "2026-12-18T17:00:00+00:00"
     }
   ],
   "sessions": [
+    {
+      "id": "st3STeAs_FE",
+      "title": "You're not going to sit quietly tonight? | Wardogs",
+      "url": "https://www.youtube.com/watch?v=st3STeAs_FE",
+      "thumb": "https://i.ytimg.com/vi/st3STeAs_FE/hqdefault.jpg",
+      "published": "2026-12-28T17:00:09+00:00",
+      "format": "long",
+      "source_url": "https://www.youtube.com/watch?v=st3STeAs_FE",
+      "rumble_url": null,
+      "rumble_embed_url": null,
+      "rumble_thumbnail": null
+    },
     {
       "id": "dxtJzVSmXIo",
       "title": "7 Wardogs Tips I Learned the Hard Way",
@@ -273,16 +283,6 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/87/s8/1/e/T/X/l/eTXlB.qR4e-small-Nothing-goes-to-plan-Wardog..jpg",
       "rumble_duration": 683,
       "rumble_published": "2026-12-17T17:30:00+00:00"
-    },
-    {
-      "id": "ku5KhLPaamU",
-      "title": "\"I've been waiting the whole game for that.\" | Wardogs",
-      "url": "https://www.youtube.com/watch?v=ku5KhLPaamU",
-      "thumb": "https://i.ytimg.com/vi/ku5KhLPaamU/hqdefault.jpg",
-      "format": "long",
-      "rumble_url": null,
-      "rumble_embed_url": null,
-      "rumble_thumbnail": null
     }
   ],
   "rumble": {
@@ -1411,11 +1411,11 @@
         "format": "long"
       }
     ],
-    "archive_checked": "2026-12-27T17:05:04.291820+00:00",
+    "archive_checked": "2026-12-28T17:05:05.791350+00:00",
     "unmatched_full": [
       "6hBOFZwuuaw",
-      "ku5KhLPaamU"
+      "st3STeAs_FE"
     ]
   },
-  "updated": "2026-12-28T15:05:08.582008+00:00"
+  "updated": "2026-12-28T17:05:09.469872+00:00"
 }
