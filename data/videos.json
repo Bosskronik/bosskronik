@@ -16,9 +16,11 @@
       "published": "2026-12-28T19:00:12+00:00",
       "format": "short",
       "source_url": "https://www.youtube.com/shorts/62NL13r5-j4",
-      "rumble_url": null,
-      "rumble_embed_url": null,
-      "rumble_thumbnail": null
+      "rumble_url": "https://rumble.com/shorts/v7kp4xy",
+      "rumble_embed_url": "https://rumble.com/embed/v7iis0g/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/1f/s8/1/g/v/p/t/gvptB.aiEB-small-Oh-nice-shot-He-was-parachu..jpg",
+      "rumble_duration": 15,
+      "rumble_published": "2026-12-28T19:30:00+00:00"
     },
     {
       "id": "st3STeAs_FE",
@@ -348,6 +350,16 @@
       }
     ],
     "catalog": [
+      {
+        "title": "\"Oh, nice shot!\" He was parachuting | Wardogs",
+        "rumble_url": "https://rumble.com/shorts/v7kp4xy",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/1f/s8/1/g/v/p/t/gvptB.aiEB-small-Oh-nice-shot-He-was-parachu..jpg",
+        "duration": 15,
+        "published": "2026-12-28T19:30:00+00:00",
+        "format": "short",
+        "rumble_embed_url": "https://rumble.com/embed/v7iis0g/",
+        "verified": true
+      },
       {
         "title": "You're not going to sit quietly tonight? | Wardogs",
         "rumble_url": "https://rumble.com/v7k17o6-youre-not-going-to-sit-quietly-tonight-wardogs.html",
@@ -1428,5 +1440,5 @@
       "6hBOFZwuuaw"
     ]
   },
-  "updated": "2026-12-28T19:05:08.552330+00:00"
+  "updated": "2026-12-28T20:05:08.679507+00:00"
 }
