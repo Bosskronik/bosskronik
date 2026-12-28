@@ -4,10 +4,24 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7,146",
-    "videos": "747",
+    "videos": "748",
     "views": "313,773"
   },
   "videos": [
+    {
+      "id": "J-Zun4jDIrQ",
+      "title": "Go, go, go, boys | Wardogs",
+      "url": "https://www.youtube.com/watch?v=J-Zun4jDIrQ",
+      "thumb": "https://i.ytimg.com/vi/J-Zun4jDIrQ/hqdefault.jpg",
+      "published": "2026-12-28T21:30:19+00:00",
+      "format": "short",
+      "source_url": "https://www.youtube.com/shorts/J-Zun4jDIrQ",
+      "rumble_url": "https://rumble.com/shorts/v7k0zs4",
+      "rumble_embed_url": "https://rumble.com/embed/v7humum/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/6a/s8/1/K/u/8/o/Ku8oB.aiEB-small-Go-go-go-boys-Wardogs..jpg",
+      "rumble_duration": 22,
+      "rumble_published": "2026-12-28T22:00:00+00:00"
+    },
     {
       "id": "62NL13r5-j4",
       "title": "\"Oh, nice shot!\" He was parachuting | Wardogs",
@@ -203,20 +217,6 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/dd/s8/1/I/c/Y/l/IcYlB.aiEB-small-The-squad-reacts-Wardogs..jpg",
       "rumble_duration": 15,
       "rumble_published": "2026-12-19T22:00:00+00:00"
-    },
-    {
-      "id": "jUPL-XzvJmk",
-      "title": "No place to hide | Wardogs",
-      "url": "https://www.youtube.com/watch?v=jUPL-XzvJmk",
-      "thumb": "https://i.ytimg.com/vi/jUPL-XzvJmk/hqdefault.jpg",
-      "published": "2026-12-19T16:30:17+00:00",
-      "format": "short",
-      "source_url": "https://www.youtube.com/shorts/jUPL-XzvJmk",
-      "rumble_url": "https://rumble.com/shorts/v7jj8ae",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcvcw/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/d4/s8/1/2/-/X/l/2-XlB.aiEB-small-No-place-to-hide-Wardogs..jpg",
-      "rumble_duration": 16,
-      "rumble_published": "2026-12-19T17:00:00+00:00"
     }
   ],
   "sessions": [
@@ -350,6 +350,16 @@
       }
     ],
     "catalog": [
+      {
+        "title": "Go, go, go, boys | Wardogs",
+        "rumble_url": "https://rumble.com/shorts/v7k0zs4",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/6a/s8/1/K/u/8/o/Ku8oB.aiEB-small-Go-go-go-boys-Wardogs..jpg",
+        "duration": 22,
+        "published": "2026-12-28T22:00:00+00:00",
+        "format": "short",
+        "rumble_embed_url": "https://rumble.com/embed/v7humum/",
+        "verified": true
+      },
       {
         "title": "\"Oh, nice shot!\" He was parachuting | Wardogs",
         "rumble_url": "https://rumble.com/shorts/v7kp4xy",
@@ -1440,5 +1450,5 @@
       "6hBOFZwuuaw"
     ]
   },
-  "updated": "2026-12-28T20:05:08.679507+00:00"
+  "updated": "2026-12-28T22:05:08.289579+00:00"
 }
