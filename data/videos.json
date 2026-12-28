@@ -16,9 +16,11 @@
       "published": "2026-12-28T17:00:09+00:00",
       "format": "long",
       "source_url": "https://www.youtube.com/watch?v=st3STeAs_FE",
-      "rumble_url": null,
-      "rumble_embed_url": null,
-      "rumble_thumbnail": null
+      "rumble_url": "https://rumble.com/v7k17o6-youre-not-going-to-sit-quietly-tonight-wardogs.html",
+      "rumble_embed_url": "https://rumble.com/embed/v7huuqo/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/4e/s8/1/w/0/-/o/w0-oB.qR4e-small-Youre-not-going-to-sit-quie..jpg",
+      "rumble_duration": 773,
+      "rumble_published": "2026-12-28T17:30:00+00:00"
     },
     {
       "id": "dxtJzVSmXIo",
@@ -226,9 +228,11 @@
       "published": "2026-12-28T17:00:09+00:00",
       "format": "long",
       "source_url": "https://www.youtube.com/watch?v=st3STeAs_FE",
-      "rumble_url": null,
-      "rumble_embed_url": null,
-      "rumble_thumbnail": null
+      "rumble_url": "https://rumble.com/v7k17o6-youre-not-going-to-sit-quietly-tonight-wardogs.html",
+      "rumble_embed_url": "https://rumble.com/embed/v7huuqo/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/4e/s8/1/w/0/-/o/w0-oB.qR4e-small-Youre-not-going-to-sit-quie..jpg",
+      "rumble_duration": 773,
+      "rumble_published": "2026-12-28T17:30:00+00:00"
     },
     {
       "id": "dxtJzVSmXIo",
@@ -300,6 +304,15 @@
     ],
     "sessions": [
       {
+        "title": "You're not going to sit quietly tonight? | Wardogs",
+        "rumble_url": "https://rumble.com/v7k17o6-youre-not-going-to-sit-quietly-tonight-wardogs.html",
+        "rumble_embed_url": "https://rumble.com/embed/v7huuqo/",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/4e/s8/1/w/0/-/o/w0-oB.qR4e-small-Youre-not-going-to-sit-quie..jpg",
+        "duration": 773,
+        "published": "2026-12-28T17:30:00+00:00",
+        "format": "long"
+      },
+      {
         "title": "7 Wardogs Tips I Learned the Hard Way",
         "rumble_url": "https://rumble.com/v7knae8-7-wardogs-tips-i-learned-the-hard-way.html",
         "rumble_embed_url": "https://rumble.com/embed/v7igxgq/",
@@ -334,18 +347,19 @@
         "duration": 683,
         "published": "2026-12-17T17:30:00+00:00",
         "format": "long"
-      },
-      {
-        "title": "The squad talks it out | Wardogs",
-        "rumble_url": "https://rumble.com/v7jj6da-the-squad-talks-it-out-wardogs.html",
-        "rumble_embed_url": "https://rumble.com/embed/v7hctfs/",
-        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/d7/s8/1/-/x/X/l/-xXlB.qR4e-small-The-squad-talks-it-out-Ward..jpg",
-        "duration": 918,
-        "published": "2026-12-13T17:30:00+00:00",
-        "format": "long"
       }
     ],
     "catalog": [
+      {
+        "title": "You're not going to sit quietly tonight? | Wardogs",
+        "rumble_url": "https://rumble.com/v7k17o6-youre-not-going-to-sit-quietly-tonight-wardogs.html",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/4e/s8/1/w/0/-/o/w0-oB.qR4e-small-Youre-not-going-to-sit-quie..jpg",
+        "duration": 773,
+        "published": "2026-12-28T17:30:00+00:00",
+        "format": "long",
+        "rumble_embed_url": "https://rumble.com/embed/v7huuqo/",
+        "verified": true
+      },
       {
         "title": "7 Wardogs Tips I Learned the Hard Way",
         "rumble_url": "https://rumble.com/v7knae8-7-wardogs-tips-i-learned-the-hard-way.html",
@@ -1413,9 +1427,8 @@
     ],
     "archive_checked": "2026-12-28T17:05:05.791350+00:00",
     "unmatched_full": [
-      "6hBOFZwuuaw",
-      "st3STeAs_FE"
+      "6hBOFZwuuaw"
     ]
   },
-  "updated": "2026-12-28T17:05:09.469872+00:00"
+  "updated": "2026-12-28T18:05:07.886698+00:00"
 }
