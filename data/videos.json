@@ -4,10 +4,24 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7,146",
-    "videos": "749",
+    "videos": "750",
     "views": "314,186"
   },
   "videos": [
+    {
+      "id": "nheaEIhUrQA",
+      "title": "Alright boys, first drop here | Wardogs",
+      "url": "https://www.youtube.com/watch?v=nheaEIhUrQA",
+      "thumb": "https://i.ytimg.com/vi/nheaEIhUrQA/hqdefault.jpg",
+      "published": "2026-12-29T16:30:04+00:00",
+      "format": "short",
+      "source_url": "https://www.youtube.com/shorts/nheaEIhUrQA",
+      "rumble_url": "https://rumble.com/shorts/v7k10au",
+      "rumble_embed_url": "https://rumble.com/embed/v7hundc/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/95/s8/1/g/F/8/o/gF8oB.aiEB-small-Alright-boys-first-drop-her..jpg",
+      "rumble_duration": 22,
+      "rumble_published": "2026-12-29T17:00:00+00:00"
+    },
     {
       "id": "cxRyj4Q20Ak",
       "title": "10 More Wardogs Tips and Tricks for Every Fight",
@@ -203,20 +217,6 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/95/s8/1/c/j/Y/l/cjYlB.aiEB-small-Right-in-the-moment-Wardogs..jpg",
       "rumble_duration": 15,
       "rumble_published": "2026-12-20T22:00:00+00:00"
-    },
-    {
-      "id": "jlXgDpbpuQM",
-      "title": "The whole street erupts | Wardogs",
-      "url": "https://www.youtube.com/watch?v=jlXgDpbpuQM",
-      "thumb": "https://i.ytimg.com/vi/jlXgDpbpuQM/hqdefault.jpg",
-      "published": "2026-12-20T16:30:04+00:00",
-      "format": "short",
-      "source_url": "https://www.youtube.com/shorts/jlXgDpbpuQM",
-      "rumble_url": "https://rumble.com/shorts/v7jj8na",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcvps/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/6f/s8/1/g/g/Y/l/ggYlB.aiEB-small-The-whole-street-erupts-War..jpg",
-      "rumble_duration": 14,
-      "rumble_published": "2026-12-20T17:00:00+00:00"
     }
   ],
   "sessions": [
@@ -352,6 +352,16 @@
       }
     ],
     "catalog": [
+      {
+        "title": "Alright boys, first drop here | Wardogs",
+        "rumble_url": "https://rumble.com/shorts/v7k10au",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/95/s8/1/g/F/8/o/gF8oB.aiEB-small-Alright-boys-first-drop-her..jpg",
+        "duration": 22,
+        "published": "2026-12-29T17:00:00+00:00",
+        "format": "short",
+        "rumble_embed_url": "https://rumble.com/embed/v7hundc/",
+        "verified": true
+      },
       {
         "title": "10 More Wardogs Tips and Tricks for Every Fight",
         "rumble_url": "https://rumble.com/v7knau4-10-more-wardogs-tips-and-tricks-for-every-fight.html",
@@ -1462,5 +1472,5 @@
       "6hBOFZwuuaw"
     ]
   },
-  "updated": "2026-12-29T15:05:06.675709+00:00"
+  "updated": "2026-12-29T17:05:07.778922+00:00"
 }
