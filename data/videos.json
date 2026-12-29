@@ -4,10 +4,24 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7,146",
-    "videos": "748",
+    "videos": "749",
     "views": "313,773"
   },
   "videos": [
+    {
+      "id": "cxRyj4Q20Ak",
+      "title": "10 More Wardogs Tips and Tricks for Every Fight",
+      "url": "https://www.youtube.com/watch?v=cxRyj4Q20Ak",
+      "thumb": "https://i.ytimg.com/vi/cxRyj4Q20Ak/hqdefault.jpg",
+      "published": "2026-12-28T23:30:22+00:00",
+      "format": "long",
+      "source_url": "https://www.youtube.com/watch?v=cxRyj4Q20Ak",
+      "rumble_url": "https://rumble.com/v7knau4-10-more-wardogs-tips-and-tricks-for-every-fight.html",
+      "rumble_embed_url": "https://rumble.com/embed/v7igxwm/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/44/s8/1/C/A/6/s/CA6sB.qR4e-small-10-More-Wardogs-Tips-and-Tr..jpg",
+      "rumble_duration": 641,
+      "rumble_published": "2026-12-29T00:00:00+00:00"
+    },
     {
       "id": "J-Zun4jDIrQ",
       "title": "Go, go, go, boys | Wardogs",
@@ -203,23 +217,23 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/6f/s8/1/g/g/Y/l/ggYlB.aiEB-small-The-whole-street-erupts-War..jpg",
       "rumble_duration": 14,
       "rumble_published": "2026-12-20T17:00:00+00:00"
-    },
-    {
-      "id": "MchEURluki8",
-      "title": "The squad reacts | Wardogs",
-      "url": "https://www.youtube.com/watch?v=MchEURluki8",
-      "thumb": "https://i.ytimg.com/vi/MchEURluki8/hqdefault.jpg",
-      "published": "2026-12-19T21:30:27+00:00",
-      "format": "short",
-      "source_url": "https://www.youtube.com/shorts/MchEURluki8",
-      "rumble_url": "https://rumble.com/shorts/v7jj8gy",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcvjg/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/dd/s8/1/I/c/Y/l/IcYlB.aiEB-small-The-squad-reacts-Wardogs..jpg",
-      "rumble_duration": 15,
-      "rumble_published": "2026-12-19T22:00:00+00:00"
     }
   ],
   "sessions": [
+    {
+      "id": "cxRyj4Q20Ak",
+      "title": "10 More Wardogs Tips and Tricks for Every Fight",
+      "url": "https://www.youtube.com/watch?v=cxRyj4Q20Ak",
+      "thumb": "https://i.ytimg.com/vi/cxRyj4Q20Ak/hqdefault.jpg",
+      "published": "2026-12-28T23:30:22+00:00",
+      "format": "long",
+      "source_url": "https://www.youtube.com/watch?v=cxRyj4Q20Ak",
+      "rumble_url": "https://rumble.com/v7knau4-10-more-wardogs-tips-and-tricks-for-every-fight.html",
+      "rumble_embed_url": "https://rumble.com/embed/v7igxwm/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/44/s8/1/C/A/6/s/CA6sB.qR4e-small-10-More-Wardogs-Tips-and-Tr..jpg",
+      "rumble_duration": 641,
+      "rumble_published": "2026-12-29T00:00:00+00:00"
+    },
     {
       "id": "st3STeAs_FE",
       "title": "You're not going to sit quietly tonight? | Wardogs",
@@ -275,18 +289,6 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/11/s8/1/G/-/X/l/G-XlB.qR4e-small-Round-after-round-Wardogs..jpg",
       "rumble_duration": 755,
       "rumble_published": "2026-12-22T17:30:00+00:00"
-    },
-    {
-      "id": "biAVCyPXLYA",
-      "title": "Nothing goes to plan | Wardogs",
-      "url": "https://www.youtube.com/watch?v=biAVCyPXLYA",
-      "thumb": "https://i.ytimg.com/vi/biAVCyPXLYA/hqdefault.jpg",
-      "format": "long",
-      "rumble_url": "https://rumble.com/v7jj7es-nothing-goes-to-plan-wardogs.html",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcuha/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/87/s8/1/e/T/X/l/eTXlB.qR4e-small-Nothing-goes-to-plan-Wardog..jpg",
-      "rumble_duration": 683,
-      "rumble_published": "2026-12-17T17:30:00+00:00"
     }
   ],
   "rumble": {
@@ -303,6 +305,15 @@
       }
     ],
     "sessions": [
+      {
+        "title": "10 More Wardogs Tips and Tricks for Every Fight",
+        "rumble_url": "https://rumble.com/v7knau4-10-more-wardogs-tips-and-tricks-for-every-fight.html",
+        "rumble_embed_url": "https://rumble.com/embed/v7igxwm/",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/44/s8/1/C/A/6/s/CA6sB.qR4e-small-10-More-Wardogs-Tips-and-Tr..jpg",
+        "duration": 641,
+        "published": "2026-12-29T00:00:00+00:00",
+        "format": "long"
+      },
       {
         "title": "You're not going to sit quietly tonight? | Wardogs",
         "rumble_url": "https://rumble.com/v7k17o6-youre-not-going-to-sit-quietly-tonight-wardogs.html",
@@ -338,18 +349,19 @@
         "duration": 755,
         "published": "2026-12-22T17:30:00+00:00",
         "format": "long"
-      },
-      {
-        "title": "Nothing goes to plan | Wardogs",
-        "rumble_url": "https://rumble.com/v7jj7es-nothing-goes-to-plan-wardogs.html",
-        "rumble_embed_url": "https://rumble.com/embed/v7hcuha/",
-        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/87/s8/1/e/T/X/l/eTXlB.qR4e-small-Nothing-goes-to-plan-Wardog..jpg",
-        "duration": 683,
-        "published": "2026-12-17T17:30:00+00:00",
-        "format": "long"
       }
     ],
     "catalog": [
+      {
+        "title": "10 More Wardogs Tips and Tricks for Every Fight",
+        "rumble_url": "https://rumble.com/v7knau4-10-more-wardogs-tips-and-tricks-for-every-fight.html",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/44/s8/1/C/A/6/s/CA6sB.qR4e-small-10-More-Wardogs-Tips-and-Tr..jpg",
+        "duration": 641,
+        "published": "2026-12-29T00:00:00+00:00",
+        "format": "long",
+        "rumble_embed_url": "https://rumble.com/embed/v7igxwm/",
+        "verified": true
+      },
       {
         "title": "Go, go, go, boys | Wardogs",
         "rumble_url": "https://rumble.com/shorts/v7k0zs4",
@@ -1450,5 +1462,5 @@
       "6hBOFZwuuaw"
     ]
   },
-  "updated": "2026-12-28T22:05:08.289579+00:00"
+  "updated": "2026-12-29T00:05:07.426838+00:00"
 }
