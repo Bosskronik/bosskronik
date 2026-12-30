@@ -16,9 +16,11 @@
       "published": "2026-12-30T17:00:10+00:00",
       "format": "long",
       "source_url": "https://www.youtube.com/watch?v=UmMrax_ehJo",
-      "rumble_url": null,
-      "rumble_embed_url": null,
-      "rumble_thumbnail": null
+      "rumble_url": "https://rumble.com/v7k18iq-odds-and-ends-from-the-match-wardogs.html",
+      "rumble_embed_url": "https://rumble.com/embed/v7huvl8/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/48/s8/1/I/f/_/o/If_oB.qR4e-small-Odds-and-ends-from-the-matc..jpg",
+      "rumble_duration": 782,
+      "rumble_published": "2026-12-30T17:30:00+00:00"
     },
     {
       "id": "nheaEIhUrQA",
@@ -226,9 +228,11 @@
       "published": "2026-12-30T17:00:10+00:00",
       "format": "long",
       "source_url": "https://www.youtube.com/watch?v=UmMrax_ehJo",
-      "rumble_url": null,
-      "rumble_embed_url": null,
-      "rumble_thumbnail": null
+      "rumble_url": "https://rumble.com/v7k18iq-odds-and-ends-from-the-match-wardogs.html",
+      "rumble_embed_url": "https://rumble.com/embed/v7huvl8/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/48/s8/1/I/f/_/o/If_oB.qR4e-small-Odds-and-ends-from-the-matc..jpg",
+      "rumble_duration": 782,
+      "rumble_published": "2026-12-30T17:30:00+00:00"
     },
     {
       "id": "cxRyj4Q20Ak",
@@ -302,6 +306,15 @@
     ],
     "sessions": [
       {
+        "title": "Odds and ends from the match | Wardogs",
+        "rumble_url": "https://rumble.com/v7k18iq-odds-and-ends-from-the-match-wardogs.html",
+        "rumble_embed_url": "https://rumble.com/embed/v7huvl8/",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/48/s8/1/I/f/_/o/If_oB.qR4e-small-Odds-and-ends-from-the-matc..jpg",
+        "duration": 782,
+        "published": "2026-12-30T17:30:00+00:00",
+        "format": "long"
+      },
+      {
         "title": "10 More Wardogs Tips and Tricks for Every Fight",
         "rumble_url": "https://rumble.com/v7knau4-10-more-wardogs-tips-and-tricks-for-every-fight.html",
         "rumble_embed_url": "https://rumble.com/embed/v7igxwm/",
@@ -336,18 +349,19 @@
         "duration": 1535,
         "published": "2026-12-26T17:30:00+00:00",
         "format": "long"
-      },
-      {
-        "title": "Round after round | Wardogs",
-        "rumble_url": "https://rumble.com/v7jj89s-round-after-round-wardogs.html",
-        "rumble_embed_url": "https://rumble.com/embed/v7hcvca/",
-        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/11/s8/1/G/-/X/l/G-XlB.qR4e-small-Round-after-round-Wardogs..jpg",
-        "duration": 755,
-        "published": "2026-12-22T17:30:00+00:00",
-        "format": "long"
       }
     ],
     "catalog": [
+      {
+        "title": "Odds and ends from the match | Wardogs",
+        "rumble_url": "https://rumble.com/v7k18iq-odds-and-ends-from-the-match-wardogs.html",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/48/s8/1/I/f/_/o/If_oB.qR4e-small-Odds-and-ends-from-the-matc..jpg",
+        "duration": 782,
+        "published": "2026-12-30T17:30:00+00:00",
+        "format": "long",
+        "rumble_embed_url": "https://rumble.com/embed/v7huvl8/",
+        "verified": true
+      },
       {
         "title": "Alright boys, first drop here | Wardogs",
         "rumble_url": "https://rumble.com/shorts/v7k10au",
@@ -1465,9 +1479,8 @@
     ],
     "archive_checked": "2026-12-30T17:05:06.178409+00:00",
     "unmatched_full": [
-      "6hBOFZwuuaw",
-      "UmMrax_ehJo"
+      "6hBOFZwuuaw"
     ]
   },
-  "updated": "2026-12-30T17:05:09.844657+00:00"
+  "updated": "2026-12-30T18:05:07.196114+00:00"
 }
