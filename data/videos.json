@@ -4,10 +4,22 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7,146",
-    "videos": "750",
+    "videos": "751",
     "views": "314,555"
   },
   "videos": [
+    {
+      "id": "UmMrax_ehJo",
+      "title": "Odds and ends from the match | Wardogs",
+      "url": "https://www.youtube.com/watch?v=UmMrax_ehJo",
+      "thumb": "https://i.ytimg.com/vi/UmMrax_ehJo/hqdefault.jpg",
+      "published": "2026-12-30T17:00:10+00:00",
+      "format": "long",
+      "source_url": "https://www.youtube.com/watch?v=UmMrax_ehJo",
+      "rumble_url": null,
+      "rumble_embed_url": null,
+      "rumble_thumbnail": null
+    },
     {
       "id": "nheaEIhUrQA",
       "title": "Alright boys, first drop here | Wardogs",
@@ -203,23 +215,21 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/5e/s8/1/u/m/Y/l/umYlB.aiEB-small-His-reaction-says-it-all-Wa..jpg",
       "rumble_duration": 15,
       "rumble_published": "2026-12-21T17:00:00+00:00"
-    },
-    {
-      "id": "nTzkg22tyN4",
-      "title": "Right in the moment | Wardogs",
-      "url": "https://www.youtube.com/watch?v=nTzkg22tyN4",
-      "thumb": "https://i.ytimg.com/vi/nTzkg22tyN4/hqdefault.jpg",
-      "published": "2026-12-20T21:30:33+00:00",
-      "format": "short",
-      "source_url": "https://www.youtube.com/shorts/nTzkg22tyN4",
-      "rumble_url": "https://rumble.com/shorts/v7jj8si",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcvv0/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/95/s8/1/c/j/Y/l/cjYlB.aiEB-small-Right-in-the-moment-Wardogs..jpg",
-      "rumble_duration": 15,
-      "rumble_published": "2026-12-20T22:00:00+00:00"
     }
   ],
   "sessions": [
+    {
+      "id": "UmMrax_ehJo",
+      "title": "Odds and ends from the match | Wardogs",
+      "url": "https://www.youtube.com/watch?v=UmMrax_ehJo",
+      "thumb": "https://i.ytimg.com/vi/UmMrax_ehJo/hqdefault.jpg",
+      "published": "2026-12-30T17:00:10+00:00",
+      "format": "long",
+      "source_url": "https://www.youtube.com/watch?v=UmMrax_ehJo",
+      "rumble_url": null,
+      "rumble_embed_url": null,
+      "rumble_thumbnail": null
+    },
     {
       "id": "cxRyj4Q20Ak",
       "title": "10 More Wardogs Tips and Tricks for Every Fight",
@@ -275,20 +285,6 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/67/s8/1/U/r/-/o/Ur-oB.qR4e-small-Not-enough-gas-Wardogs..jpg",
       "rumble_duration": 1535,
       "rumble_published": "2026-12-26T17:30:00+00:00"
-    },
-    {
-      "id": "JQTNJJI44Ms",
-      "title": "Round after round | Wardogs",
-      "url": "https://www.youtube.com/watch?v=JQTNJJI44Ms",
-      "thumb": "https://i.ytimg.com/vi/JQTNJJI44Ms/hqdefault.jpg",
-      "published": "2026-12-22T17:00:38+00:00",
-      "format": "long",
-      "source_url": "https://www.youtube.com/watch?v=JQTNJJI44Ms",
-      "rumble_url": "https://rumble.com/v7jj89s-round-after-round-wardogs.html",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcvca/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/11/s8/1/G/-/X/l/G-XlB.qR4e-small-Round-after-round-Wardogs..jpg",
-      "rumble_duration": 755,
-      "rumble_published": "2026-12-22T17:30:00+00:00"
     }
   ],
   "rumble": {
@@ -1467,10 +1463,11 @@
         "format": "long"
       }
     ],
-    "archive_checked": "2026-12-30T07:05:06.830329+00:00",
+    "archive_checked": "2026-12-30T17:05:06.178409+00:00",
     "unmatched_full": [
-      "6hBOFZwuuaw"
+      "6hBOFZwuuaw",
+      "UmMrax_ehJo"
     ]
   },
-  "updated": "2026-12-30T16:05:07.351250+00:00"
+  "updated": "2026-12-30T17:05:09.844657+00:00"
 }
