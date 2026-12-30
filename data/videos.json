@@ -4,10 +4,24 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7,146",
-    "videos": "751",
+    "videos": "752",
     "views": "314,555"
   },
   "videos": [
+    {
+      "id": "1MOPljP6VB0",
+      "title": "Reinforcements, boys, reinforcements | Wardogs",
+      "url": "https://www.youtube.com/watch?v=1MOPljP6VB0",
+      "thumb": "https://i.ytimg.com/vi/1MOPljP6VB0/hqdefault.jpg",
+      "published": "2026-12-30T21:30:06+00:00",
+      "format": "short",
+      "source_url": "https://www.youtube.com/shorts/1MOPljP6VB0",
+      "rumble_url": "https://rumble.com/shorts/v7k10s0",
+      "rumble_embed_url": "https://rumble.com/embed/v7hunui/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/3b/s8/1/W/O/8/o/WO8oB.aiEB-small-Reinforcements-boys-reinfor..jpg",
+      "rumble_duration": 22,
+      "rumble_published": "2026-12-30T22:00:00+00:00"
+    },
     {
       "id": "UmMrax_ehJo",
       "title": "Odds and ends from the match | Wardogs",
@@ -203,20 +217,6 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/11/s8/1/G/-/X/l/G-XlB.qR4e-small-Round-after-round-Wardogs..jpg",
       "rumble_duration": 755,
       "rumble_published": "2026-12-22T17:30:00+00:00"
-    },
-    {
-      "id": "0wtRBcWjvz8",
-      "title": "His reaction says it all | Wardogs",
-      "url": "https://www.youtube.com/watch?v=0wtRBcWjvz8",
-      "thumb": "https://i.ytimg.com/vi/0wtRBcWjvz8/hqdefault.jpg",
-      "published": "2026-12-21T16:30:31+00:00",
-      "format": "short",
-      "source_url": "https://www.youtube.com/shorts/0wtRBcWjvz8",
-      "rumble_url": "https://rumble.com/shorts/v7jj8yc",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcw0u/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/5e/s8/1/u/m/Y/l/umYlB.aiEB-small-His-reaction-says-it-all-Wa..jpg",
-      "rumble_duration": 15,
-      "rumble_published": "2026-12-21T17:00:00+00:00"
     }
   ],
   "sessions": [
@@ -352,6 +352,16 @@
       }
     ],
     "catalog": [
+      {
+        "title": "Reinforcements, boys, reinforcements | Wardogs",
+        "rumble_url": "https://rumble.com/shorts/v7k10s0",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/3b/s8/1/W/O/8/o/WO8oB.aiEB-small-Reinforcements-boys-reinfor..jpg",
+        "duration": 22,
+        "published": "2026-12-30T22:00:00+00:00",
+        "format": "short",
+        "rumble_embed_url": "https://rumble.com/embed/v7hunui/",
+        "verified": true
+      },
       {
         "title": "Odds and ends from the match | Wardogs",
         "rumble_url": "https://rumble.com/v7k18iq-odds-and-ends-from-the-match-wardogs.html",
@@ -1482,5 +1492,5 @@
       "6hBOFZwuuaw"
     ]
   },
-  "updated": "2026-12-30T18:05:07.196114+00:00"
+  "updated": "2026-12-30T22:05:07.449441+00:00"
 }
