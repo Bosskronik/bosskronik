@@ -34,15 +34,13 @@
     },
     {
       "id": "dxtJzVSmXIo",
-      "title": "7 Wardogs Tips I Learned the Hard Way",
+      "title": "Stop Firing Before You're Ready | Wardogs",
       "url": "https://www.youtube.com/watch?v=dxtJzVSmXIo",
       "thumb": "https://i.ytimg.com/vi/dxtJzVSmXIo/hqdefault.jpg",
       "format": "long",
-      "rumble_url": "https://rumble.com/v7knae8-7-wardogs-tips-i-learned-the-hard-way.html",
-      "rumble_embed_url": "https://rumble.com/embed/v7igxgq/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/b1/s8/1/G/r/6/s/Gr6sB.qR4e-small-7-Wardogs-Tips-I-Learned-th..jpg",
-      "rumble_duration": 705,
-      "rumble_published": "2026-12-27T23:00:00+00:00"
+      "rumble_url": null,
+      "rumble_embed_url": null,
+      "rumble_thumbnail": null
     },
     {
       "id": "PTRKNoj4zqk",
@@ -210,15 +208,13 @@
     },
     {
       "id": "dxtJzVSmXIo",
-      "title": "7 Wardogs Tips I Learned the Hard Way",
+      "title": "Stop Firing Before You're Ready | Wardogs",
       "url": "https://www.youtube.com/watch?v=dxtJzVSmXIo",
       "thumb": "https://i.ytimg.com/vi/dxtJzVSmXIo/hqdefault.jpg",
       "format": "long",
-      "rumble_url": "https://rumble.com/v7knae8-7-wardogs-tips-i-learned-the-hard-way.html",
-      "rumble_embed_url": "https://rumble.com/embed/v7igxgq/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/b1/s8/1/G/r/6/s/Gr6sB.qR4e-small-7-Wardogs-Tips-I-Learned-th..jpg",
-      "rumble_duration": 705,
-      "rumble_published": "2026-12-27T23:00:00+00:00"
+      "rumble_url": null,
+      "rumble_embed_url": null,
+      "rumble_thumbnail": null
     },
     {
       "id": "PTRKNoj4zqk",
@@ -1421,10 +1417,11 @@
         "format": "long"
       }
     ],
-    "archive_checked": "2026-12-30T04:05:04.714455+00:00",
+    "archive_checked": "2026-12-30T07:05:06.830329+00:00",
     "unmatched_full": [
-      "6hBOFZwuuaw"
+      "6hBOFZwuuaw",
+      "dxtJzVSmXIo"
     ]
   },
-  "updated": "2026-12-30T06:05:06.912556+00:00"
+  "updated": "2026-12-30T07:05:10.238349+00:00"
 }
