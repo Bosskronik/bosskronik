@@ -27,7 +27,9 @@
 :root{--navy:#0e1120;--panel:#141828e6;--panel2:#1a2036;--orange:#ff8a2a;--blue:#3a7dff;--magenta:#e23a9c;--patreon:#ff5c5c;--green:#85c742;--cream:#fff6c8;--white:#f5f7fc;--grey:#969eb2;--line:#ffffff14}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:'Rajdhani',sans-serif;color:var(--white);background:#0a0e1a url('wallpaper.jpg?v=2') center center/cover fixed no-repeat;min-height:100vh}
+body{font-family:'Rajdhani',sans-serif;color:var(--white);background:#0a0e1a url('wallpaper.jpg?v=3') center center/cover fixed no-repeat;min-height:100vh}
+/* Keep the ROBO Historian anchor in frame on portrait and near-square screens. */
+@media(max-aspect-ratio:6/5){body{background-position:86% center}}
 /* keep the photo readable: dark enough for text, light enough to see the banner */
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,#0a0e1a8c 0,#0a0e1ab8 120px,#0a0e1a99 100%)}
 a{color:inherit}
