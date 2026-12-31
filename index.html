@@ -463,8 +463,7 @@ const ROBO_TEXT={
   "rh_desc": "Pierre-Luc's second channel for non-gaming content: History of Humans, Science, World Conflicts, Tech & AI, and Trending Hot Topics, plus the daily news show \"World Overview Daily\", hosted by AI presenter Robo.",
   "rh_youtube": "ROBO Historian on YouTube",
   "rh_rumble": "ROBO Historian on Rumble",
-  "rh_full": "FULL VIDEO",
-  "rh_unknown": "not publicly listed"
+  "rh_full": "FULL VIDEO"
  },
  "fr": {
   "tag": "Brut et honnête • iRacing & FPS • ROBO Historian",
@@ -473,8 +472,7 @@ const ROBO_TEXT={
   "rh_desc": "La deuxième chaîne de Pierre-Luc, consacrée aux contenus autres que les jeux vidéo : histoire de l'humanité, sciences, conflits dans le monde, technologie et IA, et sujets tendance, ainsi que l'émission d'actualités quotidienne \"World Overview Daily\", présentée par Robo, un présentateur IA.",
   "rh_youtube": "ROBO Historian sur YouTube",
   "rh_rumble": "ROBO Historian sur Rumble",
-  "rh_full": "VIDÉO COMPLÈTE",
-  "rh_unknown": "non communiqué publiquement"
+  "rh_full": "VIDÉO COMPLÈTE"
  },
  "pt": {
   "tag": "Cru e honesto • iRacing & FPS • ROBO Historian",
@@ -483,8 +481,7 @@ const ROBO_TEXT={
   "rh_desc": "O segundo canal de Pierre-Luc, dedicado a conteúdo que não é de jogos: História da Humanidade, Ciência, Conflitos Mundiais, Tecnologia e IA e Assuntos em Alta, além do programa diário de notícias \"World Overview Daily\", apresentado por Robo, um apresentador de IA.",
   "rh_youtube": "ROBO Historian no YouTube",
   "rh_rumble": "ROBO Historian no Rumble",
-  "rh_full": "VÍDEO COMPLETO",
-  "rh_unknown": "não divulgado publicamente"
+  "rh_full": "VÍDEO COMPLETO"
  },
  "id": {
   "tag": "Apa adanya • iRacing & FPS • ROBO Historian",
@@ -493,8 +490,7 @@ const ROBO_TEXT={
   "rh_desc": "Channel kedua Pierre-Luc untuk konten non-game: Sejarah Manusia, Sains, Konflik Dunia, Teknologi & AI, dan Topik Populer, serta acara berita harian \"World Overview Daily\" yang dibawakan oleh presenter AI, Robo.",
   "rh_youtube": "ROBO Historian di YouTube",
   "rh_rumble": "ROBO Historian di Rumble",
-  "rh_full": "VIDEO LENGKAP",
-  "rh_unknown": "tidak ditampilkan ke publik"
+  "rh_full": "VIDEO LENGKAP"
  },
  "ar": {
   "tag": "صريح ومباشر • iRacing وFPS • ROBO Historian",
@@ -503,8 +499,7 @@ const ROBO_TEXT={
   "rh_desc": "القناة الثانية لبيير-لوك، المخصصة للمحتوى غير المتعلق بالألعاب: تاريخ البشر، والعلوم، والصراعات العالمية، والتكنولوجيا والذكاء الاصطناعي، والموضوعات الرائجة، بالإضافة إلى برنامج الأخبار اليومي \"World Overview Daily\" الذي يقدمه روبو، المقدّم المدعوم بالذكاء الاصطناعي.",
   "rh_youtube": "ROBO Historian على YouTube",
   "rh_rumble": "ROBO Historian على Rumble",
-  "rh_full": "فيديو كامل",
-  "rh_unknown": "غير معلن للعامة"
+  "rh_full": "فيديو كامل"
  },
  "ja": {
   "tag": "正直に • iRacing & FPS • ROBO Historian",
@@ -513,8 +508,7 @@ const ROBO_TEXT={
   "rh_desc": "Pierre-Lucの2つ目のチャンネルです。人類の歴史、科学、世界の紛争、テクノロジーとAI、話題のトピックなど、ゲーム以外のコンテンツをお届けします。AIプレゼンターのRoboが進行する毎日のニュース番組「World Overview Daily」もご覧いただけます。",
   "rh_youtube": "YouTubeのROBO Historian",
   "rh_rumble": "RumbleのROBO Historian",
-  "rh_full": "フル動画",
-  "rh_unknown": "非公開"
+  "rh_full": "フル動画"
  },
  "es": {
   "tag": "Crudo y honesto • iRacing y FPS • ROBO Historian",
@@ -523,8 +517,7 @@ const ROBO_TEXT={
   "rh_desc": "El segundo canal de Pierre-Luc, dedicado a contenido que no es de videojuegos: Historia de la Humanidad, Ciencia, Conflictos Mundiales, Tecnología e IA y Temas Tendencia, además del programa diario de noticias \"World Overview Daily\", presentado por Robo, un presentador de IA.",
   "rh_youtube": "ROBO Historian en YouTube",
   "rh_rumble": "ROBO Historian en Rumble",
-  "rh_full": "VÍDEO COMPLETO",
-  "rh_unknown": "no publicado"
+  "rh_full": "VÍDEO COMPLETO"
  },
  "de": {
   "tag": "Ehrlich • iRacing & FPS • ROBO Historian",
@@ -533,8 +526,7 @@ const ROBO_TEXT={
   "rh_desc": "Pierre-Lucs zweiter Kanal für Inhalte abseits von Gaming: Geschichte der Menschheit, Wissenschaft, Konflikte weltweit, Technik & KI und aktuelle Trendthemen. Dazu die tägliche Nachrichtensendung \"World Overview Daily\" mit dem KI-Moderator Robo.",
   "rh_youtube": "ROBO Historian auf YouTube",
   "rh_rumble": "ROBO Historian auf Rumble",
-  "rh_full": "GANZES VIDEO",
-  "rh_unknown": "nicht öffentlich angezeigt"
+  "rh_full": "GANZES VIDEO"
  }
 };
 Object.keys(ROBO_TEXT).forEach(l=>{
@@ -577,9 +569,16 @@ function renderRobo(){
  document.getElementById('rh-video').setAttribute('aria-label',(v.title||'ROBO Historian')+' — '+t('on_rumble'));
 }
 
+function platformDisplayCount(p){
+  const cards=DATA&&DATA.platform_cards;
+  let value=platformStats(p).count;
+  if(cards&&Object.prototype.hasOwnProperty.call(cards,p.k))value=cards[p.k];
+  const n=countValue(value);
+  return n!=null&&isFinite(n)&&n>=1?value:null;
+}
 function platformsByCount(){
   const st=(DATA&&DATA.stats&&DATA.stats.platforms)||{};
-  return PLATFORMS.concat(ROBO_PLATFORMS).filter(p=>p.k!=='patreon').map((p,i)=>({p,i,v:countValue(platformStats(p).count)}))
+  return PLATFORMS.concat(ROBO_PLATFORMS).filter(p=>p.k!=='patreon').map((p,i)=>({p,i,v:countValue(platformDisplayCount(p))}))
     .sort((a,b)=>{
       if((a.v==null)!==(b.v==null))return a.v==null?1:-1;
       if(a.v==null||a.v===b.v)return a.i-b.i;
@@ -596,9 +595,9 @@ function renderPlatforms(){
   const st=(DATA&&DATA.stats&&DATA.stats.platforms)||{};
   const ordered=platformsByCount().filter(p=>p.k!=='patreon');
   document.getElementById('platforms').innerHTML=ordered.map(p=>{
-    const s=platformStats(p);const cnt=fmtCount(s.count);
+    const s=platformStats(p);const cnt=fmtCount(platformDisplayCount(p));
     const label=t(s.label||p.cl);
-    const count=cnt?'<div class="c">'+esc(cnt)+'<small>'+label+'</small></div>':(p.robo?'<div class="c" style="opacity:.6">—<small>'+t('rh_unknown')+'</small></div>':'<div class="c" style="opacity:.6">→<small>'+t('followers')+'</small></div>');
+    const count=cnt?'<div class="c">'+esc(cnt)+'<small>'+label+'</small></div>':'';
     return '<a class="card" data-platform="'+p.k+'" href="'+p.url+'" target="_blank" rel="noopener">'+(ICONS[p.icon||p.k]||'')+'<div class="n">'+p.n+'</div><div class="h">'+p.h+'</div>'+count+'</a>';
   }).join('');
   document.getElementById('footplat').innerHTML=ordered.map(p=>'<a href="'+p.url+'" target="_blank" rel="noopener">'+(p.robo?p.n+' — '+p.h:p.n)+'</a>').join('');

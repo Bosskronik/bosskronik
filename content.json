@@ -65,7 +65,7 @@
     ]
   },
   "site_version": 7,
-  "updated": "2026-12-31T19:08:20.931404+00:00",
+  "updated": "2026-12-31T19:14:25.337419+00:00",
   "robo_historian": {
     "name": "ROBO Historian",
     "youtube_channel": "https://www.youtube.com/@RoboHistorian-k8q",
@@ -104,5 +104,15 @@
         "format": "long"
       }
     ]
+  },
+  "platform_cards": {
+    "youtube": "7,146",
+    "tiktok": "4,800",
+    "instagram": "98",
+    "facebook": "58",
+    "x": "31",
+    "rumble": "24",
+    "robo_youtube": null,
+    "robo_rumble": null
   }
 }
