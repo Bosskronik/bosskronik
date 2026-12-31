@@ -65,5 +65,44 @@
     ]
   },
   "site_version": 7,
-  "updated": "2026-12-31T17:05:08.425249+00:00"
+  "updated": "2026-12-31T19:08:20.931404+00:00",
+  "robo_historian": {
+    "name": "ROBO Historian",
+    "youtube_channel": "https://www.youtube.com/@RoboHistorian-k8q",
+    "rumble_channel": "https://rumble.com/c/c-8015230",
+    "platforms": {
+      "youtube": {
+        "count": null,
+        "label": "subscribers"
+      },
+      "rumble": {
+        "count": "0",
+        "label": "followers"
+      }
+    },
+    "latest": {
+      "title": "World Overview Daily: U.S. Strikes on Cuba, Taiwan Chip Bill, Ukraine's Homegrown Missiles",
+      "rumble_url": "https://rumble.com/v7kt7z2-world-overview-daily-u.s.-strikes-on-cuba-taiwan-chip-bill-ukraines-homegro.html",
+      "rumble_embed_url": "https://rumble.com/embed/UHKXg0-E9To/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/31/s8/1/E/2/9/t/E29tB.OvCc-small-World-Overview-Daily-U.S.-S..jpg",
+      "published": "2026-12-30T01:44:44+00:00",
+      "duration": 590,
+      "format": "long",
+      "id": "qCvQAlpCM-I",
+      "youtube_url": "https://www.youtube.com/watch?v=qCvQAlpCM-I",
+      "thumb": "https://i.ytimg.com/vi/qCvQAlpCM-I/hqdefault.jpg",
+      "youtube_published": "2026-12-30T01:30:26+00:00"
+    },
+    "videos": [
+      {
+        "title": "World Overview Daily: U.S. Strikes on Cuba, Taiwan Chip Bill, Ukraine's Homegrown Missiles",
+        "rumble_url": "https://rumble.com/v7kt7z2-world-overview-daily-u.s.-strikes-on-cuba-taiwan-chip-bill-ukraines-homegro.html",
+        "rumble_embed_url": "https://rumble.com/embed/UHKXg0-E9To/",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/31/s8/1/E/2/9/t/E29tB.OvCc-small-World-Overview-Daily-U.S.-S..jpg",
+        "published": "2026-12-30T01:44:44+00:00",
+        "duration": 590,
+        "format": "long"
+      }
+    ]
+  }
 }
