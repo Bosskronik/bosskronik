@@ -4,10 +4,22 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7,146",
-    "videos": "753",
+    "videos": "754",
     "views": "315,103"
   },
   "videos": [
+    {
+      "id": "uN4XAlCTSH0",
+      "title": "Alright boys, go, go, go | Wardogs",
+      "url": "https://www.youtube.com/watch?v=uN4XAlCTSH0",
+      "thumb": "https://i.ytimg.com/vi/uN4XAlCTSH0/hqdefault.jpg",
+      "published": "2026-12-31T21:30:15+00:00",
+      "format": "short",
+      "source_url": "https://www.youtube.com/shorts/uN4XAlCTSH0",
+      "rumble_url": null,
+      "rumble_embed_url": null,
+      "rumble_thumbnail": null
+    },
     {
       "id": "6RUXen5-Irg",
       "title": "A laugh on the drop | Wardogs",
@@ -203,20 +215,6 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/4d/s8/6/O/z/n/o/OznoB.eaa.jpg",
       "rumble_duration": 98,
       "rumble_published": "2026-12-23T17:00:00+00:00"
-    },
-    {
-      "id": "9qOLZFiCTh8",
-      "title": "Back in the fight | Wardogs",
-      "url": "https://www.youtube.com/watch?v=9qOLZFiCTh8",
-      "thumb": "https://i.ytimg.com/vi/9qOLZFiCTh8/hqdefault.jpg",
-      "published": "2026-12-22T21:30:16+00:00",
-      "format": "short",
-      "source_url": "https://www.youtube.com/shorts/9qOLZFiCTh8",
-      "rumble_url": "https://rumble.com/shorts/v7jj98k",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcwb2/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/0c/s8/1/e/s/Y/l/esYlB.aiEB-small-Back-in-the-fight-Wardogs..jpg",
-      "rumble_duration": 15,
-      "rumble_published": "2026-12-22T22:00:00+00:00"
     }
   ],
   "sessions": [
@@ -1502,5 +1500,5 @@
       "6hBOFZwuuaw"
     ]
   },
-  "updated": "2026-12-31T17:05:08.425249+00:00"
+  "updated": "2026-12-31T22:05:38.430293+00:00"
 }
