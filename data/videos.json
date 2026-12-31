@@ -4,10 +4,24 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7,146",
-    "videos": "752",
+    "videos": "753",
     "views": "315,103"
   },
   "videos": [
+    {
+      "id": "6RUXen5-Irg",
+      "title": "A laugh on the drop | Wardogs",
+      "url": "https://www.youtube.com/watch?v=6RUXen5-Irg",
+      "thumb": "https://i.ytimg.com/vi/6RUXen5-Irg/hqdefault.jpg",
+      "published": "2026-12-31T16:30:10+00:00",
+      "format": "short",
+      "source_url": "https://www.youtube.com/shorts/6RUXen5-Irg",
+      "rumble_url": "https://rumble.com/shorts/v7k1198",
+      "rumble_embed_url": "https://rumble.com/embed/v7huobq/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/11/s8/1/C/Y/8/o/CY8oB.aiEB-small-A-laugh-on-the-drop-Wardogs..jpg",
+      "rumble_duration": 15,
+      "rumble_published": "2026-12-31T17:00:00+00:00"
+    },
     {
       "id": "1MOPljP6VB0",
       "title": "Reinforcements, boys, reinforcements | Wardogs",
@@ -203,20 +217,6 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/0c/s8/1/e/s/Y/l/esYlB.aiEB-small-Back-in-the-fight-Wardogs..jpg",
       "rumble_duration": 15,
       "rumble_published": "2026-12-22T22:00:00+00:00"
-    },
-    {
-      "id": "JQTNJJI44Ms",
-      "title": "Round after round | Wardogs",
-      "url": "https://www.youtube.com/watch?v=JQTNJJI44Ms",
-      "thumb": "https://i.ytimg.com/vi/JQTNJJI44Ms/hqdefault.jpg",
-      "published": "2026-12-22T17:00:38+00:00",
-      "format": "long",
-      "source_url": "https://www.youtube.com/watch?v=JQTNJJI44Ms",
-      "rumble_url": "https://rumble.com/v7jj89s-round-after-round-wardogs.html",
-      "rumble_embed_url": "https://rumble.com/embed/v7hcvca/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/11/s8/1/G/-/X/l/G-XlB.qR4e-small-Round-after-round-Wardogs..jpg",
-      "rumble_duration": 755,
-      "rumble_published": "2026-12-22T17:30:00+00:00"
     }
   ],
   "sessions": [
@@ -352,6 +352,16 @@
       }
     ],
     "catalog": [
+      {
+        "title": "A laugh on the drop | Wardogs",
+        "rumble_url": "https://rumble.com/shorts/v7k1198",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/11/s8/1/C/Y/8/o/CY8oB.aiEB-small-A-laugh-on-the-drop-Wardogs..jpg",
+        "duration": 15,
+        "published": "2026-12-31T17:00:00+00:00",
+        "format": "short",
+        "rumble_embed_url": "https://rumble.com/embed/v7huobq/",
+        "verified": true
+      },
       {
         "title": "Reinforcements, boys, reinforcements | Wardogs",
         "rumble_url": "https://rumble.com/shorts/v7k10s0",
@@ -1492,5 +1502,5 @@
       "6hBOFZwuuaw"
     ]
   },
-  "updated": "2026-12-31T16:05:08.630633+00:00"
+  "updated": "2026-12-31T17:05:08.425249+00:00"
 }
