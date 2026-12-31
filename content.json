@@ -65,7 +65,7 @@
     ]
   },
   "site_version": 7,
-  "updated": "2026-12-31T22:05:38.430293+00:00",
+  "updated": "2026-12-31T23:05:11.321691+00:00",
   "robo_historian": {
     "name": "ROBO Historian",
     "youtube_channel": "https://www.youtube.com/@RoboHistorian-k8q",
@@ -81,19 +81,37 @@
       }
     },
     "latest": {
-      "title": "World Overview Daily: U.S. Strikes on Cuba, Taiwan Chip Bill, Ukraine's Homegrown Missiles",
-      "rumble_url": "https://rumble.com/v7kt7z2-world-overview-daily-u.s.-strikes-on-cuba-taiwan-chip-bill-ukraines-homegro.html",
-      "rumble_embed_url": "https://rumble.com/embed/UHKXg0-E9To/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/31/s8/1/E/2/9/t/E29tB.OvCc-small-World-Overview-Daily-U.S.-S..jpg",
-      "published": "2026-12-30T01:44:44+00:00",
-      "duration": 590,
+      "title": "Late December 2026 Rundown | ROBO Historian Trending Hot Topics E01",
+      "rumble_url": "https://rumble.com/v7kxsai-late-december-2026-rundown-robo-historian-trending-hot-topics-e01.html",
+      "rumble_embed_url": "https://rumble.com/embed/49afOxiTGlk/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/25/s8/6/6/1/X/u/61XuB.OvCc.jpg",
+      "published": "2026-12-31T22:51:45+00:00",
+      "duration": 311,
       "format": "long",
-      "id": "qCvQAlpCM-I",
-      "youtube_url": "https://www.youtube.com/watch?v=qCvQAlpCM-I",
-      "thumb": "https://i.ytimg.com/vi/qCvQAlpCM-I/hqdefault.jpg",
-      "youtube_published": "2026-12-30T01:30:26+00:00"
+      "id": "vfY_rxEWqNI",
+      "youtube_url": "https://www.youtube.com/watch?v=vfY_rxEWqNI",
+      "thumb": "https://i.ytimg.com/vi/vfY_rxEWqNI/hqdefault.jpg",
+      "youtube_published": "2026-12-31T22:38:53+00:00"
     },
     "videos": [
+      {
+        "title": "Late December 2026 Rundown | ROBO Historian Trending Hot Topics E01",
+        "rumble_url": "https://rumble.com/v7kxsai-late-december-2026-rundown-robo-historian-trending-hot-topics-e01.html",
+        "rumble_embed_url": "https://rumble.com/embed/49afOxiTGlk/",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/25/s8/6/6/1/X/u/61XuB.OvCc.jpg",
+        "published": "2026-12-31T22:51:45+00:00",
+        "duration": 311,
+        "format": "long"
+      },
+      {
+        "title": "Viral AI Agent Hype vs. What Actually Works | ROBO Historian Tech & AI Pilot 01",
+        "rumble_url": "https://rumble.com/v7kxsag-viral-ai-agent-hype-vs.-what-actually-works-robo-historian-tech-and-ai-pilo.html",
+        "rumble_embed_url": "https://rumble.com/embed/cP2Hb8SGxLU/",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/ce/s8/6/4/1/X/u/41XuB.OvCc.jpg",
+        "published": "2026-12-31T22:51:45+00:00",
+        "duration": 440,
+        "format": "long"
+      },
       {
         "title": "World Overview Daily: U.S. Strikes on Cuba, Taiwan Chip Bill, Ukraine's Homegrown Missiles",
         "rumble_url": "https://rumble.com/v7kt7z2-world-overview-daily-u.s.-strikes-on-cuba-taiwan-chip-bill-ukraines-homegro.html",
