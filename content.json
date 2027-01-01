@@ -65,7 +65,7 @@
     ]
   },
   "site_version": 7,
-  "updated": "2027-01-01T04:05:17.962346+00:00",
+  "updated": "2027-01-01T05:05:10.262975+00:00",
   "robo_historian": {
     "name": "ROBO Historian",
     "youtube_channel": "https://www.youtube.com/@RoboHistorian-k8q",
@@ -81,19 +81,28 @@
       }
     },
     "latest": {
-      "title": "Late December 2026 Rundown | ROBO Historian Trending Hot Topics E01",
-      "rumble_url": "https://rumble.com/v7kxsai-late-december-2026-rundown-robo-historian-trending-hot-topics-e01.html",
-      "rumble_embed_url": "https://rumble.com/embed/49afOxiTGlk/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/25/s8/1/6/1/X/u/61XuB.OvCc-small-Late-December-2026-Rundown-..jpg",
-      "published": "2026-12-31T22:51:45+00:00",
-      "duration": 311,
+      "title": "World Overview Daily Ep. 2 — December 29–30, 2026 | ROBO Historian",
+      "rumble_url": "https://rumble.com/v7kyb5u-world-overview-daily-ep.-2-december-2930-2026-robo-historian.html",
+      "rumble_embed_url": "https://rumble.com/embed/hWht9vkydME/",
+      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/87/s8/1/c/0/3/u/c03uB.OvCc-small-World-Overview-Daily-Ep.-2-..jpg",
+      "published": "2027-01-01T04:44:52+00:00",
+      "duration": 745,
       "format": "long",
-      "id": "vfY_rxEWqNI",
-      "youtube_url": "https://www.youtube.com/watch?v=vfY_rxEWqNI",
-      "thumb": "https://i.ytimg.com/vi/vfY_rxEWqNI/hqdefault.jpg",
-      "youtube_published": ""
+      "id": "cclWVgMJlpA",
+      "youtube_url": "https://www.youtube.com/watch?v=cclWVgMJlpA",
+      "thumb": "https://i.ytimg.com/vi/cclWVgMJlpA/hqdefault.jpg",
+      "youtube_published": "2027-01-01T04:29:52+00:00"
     },
     "videos": [
+      {
+        "title": "World Overview Daily Ep. 2 — December 29–30, 2026 | ROBO Historian",
+        "rumble_url": "https://rumble.com/v7kyb5u-world-overview-daily-ep.-2-december-2930-2026-robo-historian.html",
+        "rumble_embed_url": "https://rumble.com/embed/hWht9vkydME/",
+        "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/87/s8/1/c/0/3/u/c03uB.OvCc-small-World-Overview-Daily-Ep.-2-..jpg",
+        "published": "2027-01-01T04:44:52+00:00",
+        "duration": 745,
+        "format": "long"
+      },
       {
         "title": "Late December 2026 Rundown | ROBO Historian Trending Hot Topics E01",
         "rumble_url": "https://rumble.com/v7kxsai-late-december-2026-rundown-robo-historian-trending-hot-topics-e01.html",
