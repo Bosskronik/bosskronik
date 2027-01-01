@@ -4,10 +4,22 @@
   "fetched_via": "rss",
   "channel": {
     "subs": "7,146",
-    "videos": "754",
-    "views": "315,222"
+    "videos": "755",
+    "views": "315,360"
   },
   "videos": [
+    {
+      "id": "35N8e4EVZRo",
+      "title": "Let's get out of town, Lou | Wardogs",
+      "url": "https://www.youtube.com/watch?v=35N8e4EVZRo",
+      "thumb": "https://i.ytimg.com/vi/35N8e4EVZRo/hqdefault.jpg",
+      "published": "2027-01-01T16:30:26+00:00",
+      "format": "short",
+      "source_url": "https://www.youtube.com/shorts/35N8e4EVZRo",
+      "rumble_url": null,
+      "rumble_embed_url": null,
+      "rumble_thumbnail": null
+    },
     {
       "id": "uN4XAlCTSH0",
       "title": "Alright boys, go, go, go | Wardogs",
@@ -201,20 +213,6 @@
       "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/f1/s8/6/Q/B/o/o/QBooB.caa.jpg",
       "rumble_duration": 57,
       "rumble_published": "2026-12-24T17:00:00+00:00"
-    },
-    {
-      "id": "52iBGplg1w8",
-      "title": "Every drop brings a payout | Wardogs",
-      "url": "https://www.youtube.com/watch?v=52iBGplg1w8",
-      "thumb": "https://i.ytimg.com/vi/52iBGplg1w8/hqdefault.jpg",
-      "published": "2026-12-23T16:30:34+00:00",
-      "format": "short",
-      "source_url": "https://www.youtube.com/shorts/52iBGplg1w8",
-      "rumble_url": "https://rumble.com/shorts/v7jwvhk",
-      "rumble_embed_url": "https://rumble.com/embed/v7hqik2/",
-      "rumble_thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/4d/s8/6/O/z/n/o/OznoB.eaa.jpg",
-      "rumble_duration": 98,
-      "rumble_published": "2026-12-23T17:00:00+00:00"
     }
   ],
   "sessions": [
@@ -1500,5 +1498,5 @@
       "6hBOFZwuuaw"
     ]
   },
-  "updated": "2027-01-01T11:05:06.833539+00:00"
+  "updated": "2027-01-01T17:05:08.504435+00:00"
 }
